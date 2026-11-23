@@ -1,0 +1,33 @@
+[Info] Opening project file
+[Info] Running compilation ...
+
+===================================== Compiler Message Begins =====================================
+cuplx
+time: 0 secs
+cupla
+time: 0 secs
+cuplb
+time: 0 secs
+cuplm
+time: 0 secs
+cuplc
+time: 0 secs
+total time: 0 secs
+Normal exit
+Error Code = 0
+
+====================================== Compiler Message Ends ======================================
+[Info] Running ATF1504 Fitter ...
+
+====================================== Fitter Message Begins ======================================
+Atmel ATF1504 Fitter Version 1918 (3-21-07)
+Copyright 1999,2000 Atmel Corporation
+---------------------------------------------------------
+ Fitter_Pass 1, Preassign = KEEP, LOGIC_DOUBLING : OFF 
+ ... 
+ Design fits successfully
+ 
+
+======================================= Fitter Message Ends =======================================
+[Info] Design compiled and fitted successfully
+[Info] Project file saved ... exiting application

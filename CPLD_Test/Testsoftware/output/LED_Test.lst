@@ -1,0 +1,37 @@
+LISTING FOR LOGIC DESCRIPTION FILE: LED_Test.pld                     Page 1
+
+CUPL(WM): Universal Compiler for Programmable Logic
+Version 5.0a Serial# MW-10400000
+Copyright (c) 1983, 1998 Logical Devices, Inc.
+Created Sun Nov 22 16:51:21 2026
+
+  1:Name     LED_Test ;
+  2:PartNo   00 ;
+  3:Date     21.11.2026 ;
+  4:Revision 01 ;
+  5:Designer JEG ;
+  6:Company  Home ;
+  7:Assembly None ;
+  8:Location None ;
+  9:Device   f1504plcc44 ;
+ 10:
+ 11:/* Fitter-Optionen fuer ATF1504AS */
+ 12:PROPERTY ATMEL {JTAG=ON};
+ 13:PROPERTY ATMEL {SVF=ON};
+ 14:
+ 15:/* Eingaenge (low-aktiv durch Pull-up gegen Masse) */
+ 16:PIN 4  = !btn1 ;    /* User-Taster 1 (SW101) */
+ 17:PIN 5  = !btn2 ;    /* User-Taster 2 (SW102) */
+ 18:
+ 19:/* Ausgaenge (high-aktiv gegen Masse) */
+ 20:PIN 6  = led1 ;     /* Gruene LED (D100) */
+ 21:PIN 8  = led2 ;     /* Rote LED (D101) */
+ 22:
+ 23:/* Logik-Gleichungen */
+ 24:led1 = btn1 ;              /* Gruene LED leuchtet bei Taster 1 */
+ 25:led2 = btn1 & btn2 ;       /* Rote LED leuchtet nur bei BEIDEN Tastern */
+ 26:
+ 27:
+
+
+

@@ -1,0 +1,17 @@
+
+Erklärung zur Software:
+
+1. Der Interrupt-Takt: Timer1 ist so berechnet, dass er alle 125 Mikrosekunden triggert. 
+Das entspricht exakt den geforderten 8 kHz.
+
+2. Das Entpacken (State Machine): 
+Bei jedem ersten Interrupt-Aufruf holt der PIC über den SPI-Bus ein Byte aus dem Flash-Speicher, 
+gibt das obere Nibble an das R-2R-Netzwerk aus und merkt sich das Byte. 
+Beim nächsten Aufruf gibt er direkt das untere Nibble aus, ohne den SPI-Bus zu belasten. 
+Das spart extrem viel Rechenzeit.
+
+3. Bit-Mapping auf PORTC: Da Pin RC3 für /CS reserviert ist und RC7 für SPI verwendet wird, 
+teilt der Code das 4-Bit Sample auf: Die unteren 3 Bit gehen auf RC0-RC2, das oberste Bit (MSB) 
+wird auf RC6 geschoben.
+
+Sie können diesen Code direkt in ein neues MPLAB X Projekt kopieren. 

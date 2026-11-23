@@ -1,0 +1,25 @@
+Name     LED_Test ;
+PartNo   00 ;
+Date     21.11.2026 ;
+Revision 01 ;
+Designer JEG ;
+Company  Home ;
+Assembly None ;
+Location None ;
+Device   f1504plcc44 ;
+
+/* Fitter-Optionen fuer ATF1504AS */
+PROPERTY ATMEL {JTAG=ON};
+PROPERTY ATMEL {SVF=ON};
+
+/* Eingaenge (low-aktiv durch Pull-up gegen Masse) */
+PIN 4  = !btn1 ;    /* User-Taster 1 (SW101) */
+PIN 5  = !btn2 ;    /* User-Taster 2 (SW102) */
+
+/* Ausgaenge (high-aktiv gegen Masse) */
+PIN 6  = led1 ;     /* Gruene LED (D100) */
+PIN 8  = led2 ;     /* Rote LED (D101) */
+
+/* Logik-Gleichungen */
+led1 = btn1 ;              /* Gruene LED leuchtet bei Taster 1 */
+led2 = btn1 & btn2 ;       /* Rote LED leuchtet nur bei BEIDEN Tastern */

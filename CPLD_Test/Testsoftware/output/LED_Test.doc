@@ -1,0 +1,47 @@
+
+*******************************************************************************
+                                   LED_Test
+*******************************************************************************
+
+CUPL(WM)        5.0a Serial# MW-10400000
+Device          f1504ispplcc44  Library DLIB-h-40-1
+Created         Sun Nov 22 16:51:21 2026
+Name            LED_Test 
+Partno          00 
+Revision        01 
+Date            21.11.2026 
+Designer        JEG 
+Company         Home 
+Assembly        None 
+Location        None 
+
+===============================================================================
+                            Expanded Product Terms
+===============================================================================
+
+led1 =>
+    btn1
+
+led2 =>
+    btn1 & btn2
+
+
+===============================================================================
+                                 Symbol Table
+===============================================================================
+
+Pin Variable                                    Pterms   Max     Min    
+Pol   Name              Ext     Pin     Type     Used   Pterms  Level   
+--- --------            ---     ---     ----    ------  ------  -----   
+
+ !  btn1                        4        V        -       -       -     
+ !  btn2                        5        V        -       -       -     
+    led1                        6        V        1       0       1     
+    led2                        8        V        1       0       1     
+
+
+LEGEND    D : default variable         F : field      G : group
+          I : intermediate variable    N : node       M : extended node
+          U : undefined                V : variable   X : extended variable
+          T : function
+

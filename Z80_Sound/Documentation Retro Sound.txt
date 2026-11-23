@@ -1,0 +1,65 @@
+
+
+       PIC16F689 (DIP-20)
+          +---_---+
+    VDD --|1    20|-- VSS (GND)
+    RA5 --|2    19|-- RA0 <--- Z80 D0 (Eingang)
+    RA4 --|3    18|-- RA1 <--- Z80 D1 (Eingang)
+   MCLR --|4    17|-- RA2 <--- Z80 D2 (Eingang)
+    RC5 --|5    16|-- RC0 ---> R-2R Bit 0 (LSB) -> [2R]--+
+    RC4 --|6    15|-- RC1 ---> R-2R Bit 1       -> [2R]--+-- Audio Out
+SPI SCK <-|7    14|-- RC2 ---> R-2R Bit 2       -> [2R]--+
+SPI SDI ->|8    13|-- RC3 ---> SPI /CS (Ausgang)         |
+SPI SDO <-|9    12|-- RC6 ---> R-2R Bit 3 (MSB) -> [2R]--+
+    RB7 --|10   11|-- RB4
+          +-------+
+
+Hinweis zur R-2R-Leiter: Bit 3 (MSB) liefert den größten Strom, Bit 0 (LSB) den geringsten. 
+Zwischen den Stufen des Ausgangsknotens sitzen jeweils die Widerstände mit dem Wert R.
+
+1. Der Tiefpassfilter (Glättung des 8-kHz-Takts)
+
+Wenn Sie einen Kondensator direkt hinter der R-2R-Leiter gegen Masse (GND) schalten, nutzen Sie den Innenwiderstand des Netzwerks als Widerstand
+für einen RC-Tiefpass.
+
+• Berechnung: Da das Audiosignal bei 8 kHz abgetastet wird, liegt die maximale Tonfrequenz (Nyquist-Grenze) bei 4 kHz. 
+  Alles darüber ist digitaler Takt-Müll (Aliasing), den wir abscheiden wollen.
+• Praxiswert: Wenn Ihr R-2R-Netzwerk z. B. aus 10 kΩ und 20 kΩ Widerständen besteht, beträgt der effektive Ausgangswiderstand der Leiter 
+  immer exakt 10 kΩ (R). Wenn Sie dahinter einen Kondensator mit 3,9 nF (oder 4,7 nF) gegen Masse hängen, liegt die Grenzfrequenz bei 
+  ca. 3,4 bis 4 kHz. Das filtert den digitalen Takt perfekt heraus.
+  
+
+2. Der Audioverstärker: LM386 (DIP-8)
+
+Der absolute Klassiker für solche Projekte ist der LM386. Er ist ab Lager lieferbar, extrem robust, läuft direkt mit Ihren 5V und 
+treibt mühelos einen kleinen 8-Ohm-Lautsprecher an.
+
+Die minimale Beschaltung des LM386:
+
+Da Sie das Signal direkt aus einem Mikrocontroller-Netzwerk speisen, müssen wir die Gleichspannung entkoppeln und die 
+Lautstärke regelbar machen.
+
+                                       +5V
+                                        |
+                   100nF        +-------+-------+
+ R-2R ----[ R ]---+--||--[ 10k ]|6 (Vs)         |   100µF
+ Output           |      Poti   |    LM386      |----||----+---> Lautsprecher
+                 ===            |3 (+In)   (Out)|5         |     (8 Ohm)
+              C  ---            |               |         [ ] 10 Ohm
+
+                  |  GND -------|2 (-In) (Byp)7 |         [_]
+                 GND            +-------+-------+          |
+                                        |                 === 47nF
+                                       GND                ---
+                                                           |
+                                                          GND
+
+• Widerstand R & Kondensator C: Das ist Ihr Tiefpass (R = 10 kΩ, C = 3,9 nF).
+• Kondensator vor dem Poti (100 nF): Dieser blockiert die Gleichspannung (DC-Offset) des PIC-Ausgangs. Am Poti kommt reines Wechselspannung-Audio an.
+• 10k Poti: Der Schleifer (mittlerer Pin) geht an Pin 3 des LM386 und dient als Lautstärkeregler.
+• Ausgangskreis (Pin 5):
+	• Der 100 µF bis 250 µF Elko ist zwingend notwendig, da er die Gleichspannung blockiert, bevor das Signal in den 8-Ohm-Lautsprecher fließt 
+    (sonst brennt die Spule des Lautsprechers durch).
+	• Das kleine Glied aus 10 Ohm + 47 nF gegen Masse (Boucherot-Glied) verhindert, dass der Verstärker bei hohen Frequenzen zu schwingen beginnt.
+• Pin 1 und 8 (Gain): Wenn Sie diese Pins unbeschaltet lassen, hat der LM386 eine interne 20-fache Verstärkung. 
+  Das ist für ein 5V-System perfekt und sorgt für ein sehr geringes Rauschen.

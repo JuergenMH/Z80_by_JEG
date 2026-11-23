@@ -1,0 +1,13 @@
+
+Important Details:
+
+• Platform: Updated with a modern GUI supporting Windows 10 and Windows 11 (as well as legacy support).
+
+• Serial Number: WinCUPL historically requires a serial number during setup 
+  (commonly referenced as 60008009 via Microchip support documentation).
+                          ========
+                          
+• Features: Includes the CUPL hardware description language compiler, functional simulator, 
+  and JEDEC file generator for Microchip/Atmel SPLDs and CPLDs (such as ATF15xx and GAL devices).
+  
+  

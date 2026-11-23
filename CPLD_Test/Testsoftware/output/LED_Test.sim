@@ -1,0 +1,18 @@
+%SIGNAL
+PIN   4 = !btn1 
+PIN   5 = !btn2 
+PIN   6 =  led1 
+PIN   8 =  led2 
+%END
+
+%FIELD
+%END
+
+%EQUATION
+led1 =>
+    btn1
+
+led2 =>
+    btn1 & btn2
+
+%END

@@ -1,0 +1,9 @@
+CHIP "X:\LED_Test" ASSIGNED TO AN PLCC44
+led2					: 8
+TDI					: 7
+led1					: 6
+btn2					: 5
+btn1					: 4
+TMS					: 13
+TCK					: 32
+TDO					: 38

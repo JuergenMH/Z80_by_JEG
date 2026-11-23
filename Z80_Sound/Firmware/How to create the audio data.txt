@@ -1,0 +1,63 @@
+Hier ist der kompakte Ablauf, um aus einer beliebigen Tondatei die passenden Binärdaten für das 
+Programmiergerät zu erzeugen:
+
+1. Audio-Vorbereitung in Audacity
+
+• Importieren: Gewünschten Ton (z. B. Gong als .wav oder .mp3) in Audacity öffnen.
+• Mono konvertieren: Falls Stereo, im Menü über Spuren → Mix → Stereo in Mono heruntermischen wählen.
+• Sample-Rate einstellen: Unten links im Projekt (bzw. in den Spureneigenschaften) die Rate fest auf 8000 Hz umstellen.
+• Länge beschneiden: Ton exakt auf maximal 2,0 Sekunden zuschneiden (alles dahinter löschen), damit es perfekt in die Speicherblöcke passt.
+
+2. Exportieren als unkomprimiertes Raw (8-Bit)
+
+• Export-Menü: Auf Datei → Exportieren → Audio exportieren... klicken.
+• Format wählen: Als Dateityp "Andere unkomprimierte Dateien" wählen.
+• Header & Codierung:
+	• Header: RAW (header-less)
+	• Codierung: Unsigned 8-bit PCM
+• Speichern: Als sound1.raw exportieren [1] (enthält jetzt 16.000 Bytes für 2 Sekunden).
+
+3. Konvertierung in das 4-Bit-„Gepackte“-Format
+
+Da Audacity keine direkt gepackten 4-Bit-Dateien nativ ausgibt, wandeln Sie die 16.000 Bytes (8-Bit) in 8.000 Bytes (gepacktes 4-Bit) um:
+• Variante A (Per Python-Skript – am genauesten):
+
+Ein kurzes Skript liest die 8-Bit-Datei, nimmt von je zwei aufeinanderfolgenden Bytes die oberen 4 Bit und fügt sie zu einem neuen Byte zusammen (Byte 1 = High-Nibble, Byte 2 = Low-Nibble).
+• Variante B (Über Online-Konverter oder Tools wie 'sox'):
+Die sound1.raw mittels des Kommandozeilen-Tools sox oder eines Audio-zu-C-Array-Konverters im Internet 
+(Einstellung: 4-bit Unsigned PCM / Dialogic ADPCM / Packed) konvertieren lassen und als .bin-Datei speichern.
+
+4. Flashen mit MiniPro / TL866
+
+• Zusammenfügen: Die einzelnen 8.000-Byte-Dateien der verschiedenen Sounds in einem Hex-Editor (z. B. HxD) 
+lückenlos hintereinanderkopieren (Sound 1 ab 0x0000, Sound 2 ab 0x1F40 bzw. 8000 dezimal, etc.).
+
+• Datei laden: Die finale Gesamt-Datei (maximal 64 KB) in der MiniPro-Software als Binärdatei (.bin / .raw) öffnen.
+
+• Brennen: Den 25LC512 auswählen, Chip in den Programmer stecken und auf Program (Schreiben) klicken.
+
+5. Script für die Umwandlung in das gepackte Format.
+
+Hier ist das Python-Skript. Es liest die von Audacity exportierte 8-Bit unkomprimierte RAW-Datei ein, 
+reduziert die Lautstärkewerte auf 4 Bit und packt jeweils zwei Samples in ein einziges Byte 
+(erstes Sample ins High-Nibble, zweites ins Low-Nibble).
+Zusätzlich sorgt das Skript automatisch dafür, dass die Ausgabedatei exakt 8.000 Bytes groß wird 
+(genau 2 Sekunden bei 8 kHz), indem es zu kurze Sounds mit Stille auffüllt oder zu lange Sounds abschneidet.
+
+  Script in .py Datei. Hier dier Erläuterungen dazu
+
+
+Verwendung des Skripts:
+
+1. Kopieren Sie den Code in eine Textdatei und speichern Sie diese als pack_audio.py in demselben Ordner, 
+in dem Ihre exportierte sound1.raw aus Audacity liegt.
+
+2. Führen Sie das Skript in Ihrer Kommandozeile aus: python pack_audio.py.
+
+3. Das Skript erzeugt die Datei sound1.bin, die exakt 8.000 Bytes groß ist.
+Wenn Sie alle Ihre Sounds (bis zu 8 Stück) so konvertiert haben, können Sie die entstandenen 
+.bin-Dateien einfach in einem Hex-Editor (wie HxD) hintereinanderkopieren, 
+um das finale 64-KB-Image für die MiniPro-Software zu erstellen.
+
+Damit haben Sie alle Bausteine von der Hardware über die PIC-Software bis zur Datenaufbereitung zusammen. 
+Lassen Sie mich wissen, wenn beim Zusammenbau des Projekts auf dem Breadboard oder beim Kompilieren in MPLAB X noch Fragen aufkommen!

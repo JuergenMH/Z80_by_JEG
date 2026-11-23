@@ -1,0 +1,31 @@
+#$ TOOL CUPL
+# Berkeley PLA format generated using CUPL(WM) 5.0a
+# Serial#  MW-10400000
+# Created  Sun Nov 22 16:51:21 2026
+#
+#    Name        LED_Test
+#    Partno      00
+#    Revision    01
+#    Date        21.11.2026
+#    Designer    JEG
+#    Company     Home
+#    Assembly    None
+#    Location    None
+#
+#$ TITLE  LED_Test
+#$ PROPERTY ATMEL JTAG = ON
+#$ PROPERTY ATMEL SVF = ON
+#$ MODULE  LED_Test
+#$ JEDECFILE  LED_Test
+#$ DEVICE  f1504ispplcc44
+#$ PINS   4 btn1+:4 btn2+:5 led1+:6 led2+:8 
+.i 2
+.o 2
+.type f
+.ilb  btn1 btn2 
+.ob   led1 led2 
+.phase 11
+.p 2
+0- 10
+00 01
+.e

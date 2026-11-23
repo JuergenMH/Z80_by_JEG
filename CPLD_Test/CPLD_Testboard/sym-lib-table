@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "CPLD") (type "KiCad") (uri "${KIPRJMOD}/2026-11-12_15-52-59.kicad_sym") (options "") (descr ""))
+)

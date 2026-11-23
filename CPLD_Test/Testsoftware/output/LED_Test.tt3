@@ -1,0 +1,14 @@
+#$ TOOL CUPL Atmel 1504 1918
+#$ MODULE LED_Test
+#$ JEDECFILE LED_Test
+#$ PINS 4 led1:6 led2:8 btn1:4 btn2:5 
+#$ NODES 0 
+.type fr
+.i 2
+.o 2
+.ilb btn1 btn2
+.ob led1 led2
+.p 2
+0-	1~
+00	~1
+.end
