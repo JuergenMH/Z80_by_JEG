@@ -1,0 +1,16 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "81e6a3d7-29bf-479c-bba1-4027a1d142dd")
+	(paper "A4")
+	(title_block
+		(title "Place Project Name In Page Setup!")
+		(date "2024-09-30")
+		(rev "0.0.1")
+		(company "Ingenieurbüro für Elektrotechnik")
+		(comment 1 "Dipl.-Ing. Jürgen Eggeling")
+		(comment 2 "Author: Jürgen Eggeling")
+	)
+	(lib_symbols)
+)

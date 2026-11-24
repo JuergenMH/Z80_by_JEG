@@ -772,13 +772,25 @@
         "uuid": "e6d8484d-2bb5-441d-9b2b-e37a9f2fa458"
       }
     ],
-    "used_designators": "U1-5,Y1-2",
+    "used_designators": "#PWR1-8,#PWR107,#PWR109-114,#PWR117-120,C1-7,J101,R103,R105,U1-6,U102,Y1-2",
     "variants": []
   },
   "sheets": [
     [
       "e6d8484d-2bb5-441d-9b2b-e37a9f2fa458",
       "Z80_Mainboard"
+    ],
+    [
+      "b4ff6e65-fc40-4ebd-8d5f-0f2b1dc9ba92",
+      "Power"
+    ],
+    [
+      "fa1ab487-706b-49d4-94b7-87df03cd958f",
+      "CPU"
+    ],
+    [
+      "8a74ef10-bbf7-4f57-aba9-0f45f62f38e0",
+      "IO"
     ]
   ],
   "text_variables": {},
