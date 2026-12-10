@@ -772,7 +772,7 @@
         "uuid": "e6d8484d-2bb5-441d-9b2b-e37a9f2fa458"
       }
     ],
-    "used_designators": "#PWR1-8,#PWR107,#PWR109-114,#PWR117-120,C1-7,J101,R103,R105,U1-6,U102,Y1-2",
+    "used_designators": "#PWR1-18,#PWR107,#PWR109-121,C1-8,D1-2,J101,J103,R1-2,R103,R105,RN1-2,SW1-2,U1-7,U102,Y1-2",
     "variants": []
   },
   "sheets": [
@@ -786,11 +786,11 @@
     ],
     [
       "fa1ab487-706b-49d4-94b7-87df03cd958f",
-      "CPU"
+      "Reset, Clock, Glue-Logic"
     ],
     [
       "8a74ef10-bbf7-4f57-aba9-0f45f62f38e0",
-      "IO"
+      "UART"
     ]
   ],
   "text_variables": {},

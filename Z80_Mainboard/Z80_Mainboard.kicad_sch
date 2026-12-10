@@ -1264,7 +1264,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "8a74ef10-bbf7-4f57-aba9-0f45f62f38e0")
-		(property "Sheetname" "IO"
+		(property "Sheetname" "UART"
 			(at 177.8 126.2884 0)
 			(show_name yes)
 			(do_not_autoplace no)
@@ -1356,7 +1356,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "fa1ab487-706b-49d4-94b7-87df03cd958f")
-		(property "Sheetname" "CPU"
+		(property "Sheetname" "Reset, Clock, Glue-Logic"
 			(at 114.3 126.2884 0)
 			(show_name yes)
 			(do_not_autoplace no)
