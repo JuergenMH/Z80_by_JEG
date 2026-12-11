@@ -546,7 +546,6 @@
         "bus_width": 12,
         "clearance": 0.3,
         "diff_pair_gap": 0.25,
-        "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
         "line_style": 0,
         "microvia_diameter": 0.3,
@@ -565,7 +564,6 @@
         "bus_width": 12,
         "clearance": 0.2,
         "diff_pair_gap": 0.25,
-        "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
         "line_style": 0,
         "microvia_diameter": 0.3,
@@ -584,7 +582,6 @@
         "bus_width": 12,
         "clearance": 0.2,
         "diff_pair_gap": 0.25,
-        "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
         "line_style": 0,
         "microvia_diameter": 0.3,
@@ -603,7 +600,6 @@
         "bus_width": 12,
         "clearance": 0.2,
         "diff_pair_gap": 0.25,
-        "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.4,
         "line_style": 0,
         "microvia_diameter": 0.3,
@@ -622,7 +618,6 @@
         "bus_width": 12,
         "clearance": 0.2,
         "diff_pair_gap": 0.25,
-        "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.3,
         "line_style": 0,
         "microvia_diameter": 0.3,
@@ -660,7 +655,7 @@
     "page_layout_descr_file": ""
   },
   "schematic": {
-    "annotate_start_num": 0,
+    "annotate_start_num": 499,
     "annotation": {
       "method": 0,
       "sort_order": 0
@@ -772,7 +767,7 @@
         "uuid": "e6d8484d-2bb5-441d-9b2b-e37a9f2fa458"
       }
     ],
-    "used_designators": "#PWR1-30,#PWR107,#PWR109-123,C1-11,D1-2,J1-2,J101,J103,J402,JP1-2,P1-2,R1-6,R103,R105,RN1-2,SW1-2,U1-8,U102,Y1-2",
+    "used_designators": "#PWR1-59,#PWR107,#PWR109-126,#PWR300-335,#PWR400-415,#PWR500-527,#PWR600-617,C1-17,C300-311,C400-403,C500-508,C600-602,D1-4,D500-501,D600-601,J1-2,J4,J101,J103,J300-301,J400-403,J500-505,J600-601,JP1-2,JP4,JP300-301,P1-2,R1-14,R103,R105,R300-302,R500-505,R600-605,RN1-2,RN500,RN600,SW1-4,SW300-301,SW500-502,SW600,U1-12,U102,U300-308,U400-402,U500-503,U600-601,Y1-2,Y4,Y301",
     "variants": []
   },
   "sheets": [
@@ -789,8 +784,16 @@
       "Reset, Clock, Glue-Logic"
     ],
     [
+      "7c651d40-93f1-4091-a48d-cc5418babb3f",
+      "CPU, RAM, ROM"
+    ],
+    [
       "8a74ef10-bbf7-4f57-aba9-0f45f62f38e0",
       "UART &S Sound Interface"
+    ],
+    [
+      "adcda9c5-a4f4-477b-a74b-4e995c2c7c42",
+      "PIO & Hex-Interface"
     ]
   ],
   "text_variables": {},

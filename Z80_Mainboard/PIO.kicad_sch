@@ -1,0 +1,28 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "0a71d768-dfba-43bc-ba0b-83f24fa68ce5")
+	(paper "A4")
+	(title_block
+		(title "Z80 Homebrew computer main board")
+		(date "2026-12-11")
+		(rev "0.0.1")
+		(company "Ingenieurbüro für Elektrotechnik")
+		(comment 1 "Dipl.-Ing. Jürgen Eggeling")
+		(comment 2 "Author: Jürgen Eggeling")
+	)
+	(lib_symbols)
+	(rectangle
+		(start 19.05 15.875)
+		(end 127 127)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "2afc149a-d5c7-4822-b950-548033493e80")
+	)
+)

@@ -5,8 +5,8 @@
 	(uuid "81e6a3d7-29bf-479c-bba1-4027a1d142dd")
 	(paper "A4")
 	(title_block
-		(title "Place Project Name In Page Setup!")
-		(date "2024-09-30")
+		(title "Z80 Homebrew computer main board")
+		(date "2026-12-11")
 		(rev "0.0.1")
 		(company "Ingenieurbüro für Elektrotechnik")
 		(comment 1 "Dipl.-Ing. Jürgen Eggeling")
