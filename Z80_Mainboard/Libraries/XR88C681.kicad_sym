@@ -1,13 +1,17 @@
 (kicad_symbol_lib
-	(version 20241209)
+	(version 20251024)
 	(generator "kicad_symbol_editor")
 	(generator_version "10.0")
 	(symbol "XR88C681"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
 			(at -17.78 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17,6 +21,8 @@
 		)
 		(property "Value" "XR88C681"
 			(at -17.78 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26,29 +32,35 @@
 		)
 		(property "Footprint" "Package_DIP:DIP-40_W15.24mm"
 			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" "https://www.maxlinear.com/ds/xr88c681_211_060706.pdf"
 			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "Dual Universal Asynchronous Receiver/Transmitter (DUART), DIP-40"
 			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(symbol "XR88C681_0_1"
@@ -65,42 +77,6 @@
 			)
 		)
 		(symbol "XR88C681_1_1"
-			(pin power_in line
-				(at 0 45.72 270)
-				(length 5.08)
-				(name "VCC"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "40"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 0 -45.72 90)
-				(length 5.08)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "20"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -22.86 35.56 0)
 				(length 5.08)
@@ -120,6 +96,24 @@
 				)
 			)
 			(pin input line
+				(at 22.86 10.16 180)
+				(length 5.08)
+				(name "IP3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
 				(at -22.86 33.02 0)
 				(length 5.08)
 				(name "A1"
@@ -130,6 +124,24 @@
 					)
 				)
 				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 22.86 15.24 180)
+				(length 5.08)
+				(name "IP1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -173,17 +185,17 @@
 					)
 				)
 			)
-			(pin bidirectional line
-				(at -22.86 20.32 0)
+			(pin input line
+				(at 22.86 17.78 180)
 				(length 5.08)
-				(name "D0"
+				(name "IP0"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "19"
+				(number "7"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -191,17 +203,17 @@
 					)
 				)
 			)
-			(pin bidirectional line
-				(at -22.86 17.78 0)
+			(pin input inverted
+				(at -22.86 -10.16 0)
 				(length 5.08)
-				(name "D1"
+				(name "~{WR}"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "22"
+				(number "8"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -209,17 +221,17 @@
 					)
 				)
 			)
-			(pin bidirectional line
-				(at -22.86 15.24 0)
+			(pin input inverted
+				(at -22.86 -7.62 0)
 				(length 5.08)
-				(name "D2"
+				(name "~{RD}"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "18"
+				(number "9"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -227,17 +239,17 @@
 					)
 				)
 			)
-			(pin bidirectional line
-				(at -22.86 12.7 0)
+			(pin input line
+				(at 22.86 27.94 180)
 				(length 5.08)
-				(name "D3"
+				(name "RXDB"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "23"
+				(number "10"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -245,17 +257,17 @@
 					)
 				)
 			)
-			(pin bidirectional line
-				(at -22.86 10.16 0)
+			(pin output line
+				(at 22.86 25.4 180)
 				(length 5.08)
-				(name "D4"
+				(name "TXDB"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "17"
+				(number "11"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -263,17 +275,71 @@
 					)
 				)
 			)
-			(pin bidirectional line
-				(at -22.86 7.62 0)
+			(pin output line
+				(at 22.86 -7.62 180)
 				(length 5.08)
-				(name "D5"
+				(name "OP1"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "24"
+				(number "12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 22.86 -12.7 180)
+				(length 5.08)
+				(name "OP3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 22.86 -17.78 180)
+				(length 5.08)
+				(name "OP5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 22.86 -22.86 180)
+				(length 5.08)
+				(name "OP7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "15"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -300,16 +366,16 @@
 				)
 			)
 			(pin bidirectional line
-				(at -22.86 2.54 0)
+				(at -22.86 10.16 0)
 				(length 5.08)
-				(name "D7"
+				(name "D4"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "25"
+				(number "17"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -317,17 +383,17 @@
 					)
 				)
 			)
-			(pin input inverted
-				(at -22.86 -5.08 0)
+			(pin bidirectional line
+				(at -22.86 15.24 0)
 				(length 5.08)
-				(name "~{CS}"
+				(name "D2"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "35"
+				(number "18"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -335,17 +401,17 @@
 					)
 				)
 			)
-			(pin input inverted
-				(at -22.86 -7.62 0)
+			(pin bidirectional line
+				(at -22.86 20.32 0)
 				(length 5.08)
-				(name "~{RD}"
+				(name "D0"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "9"
+				(number "19"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -353,17 +419,17 @@
 					)
 				)
 			)
-			(pin input inverted
-				(at -22.86 -10.16 0)
+			(pin power_in line
+				(at 0 -45.72 90)
 				(length 5.08)
-				(name "~{WR}"
+				(name "GND"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "8"
+				(number "20"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -389,17 +455,179 @@
 					)
 				)
 			)
-			(pin input line
-				(at -22.86 -15.24 0)
+			(pin bidirectional line
+				(at -22.86 17.78 0)
 				(length 5.08)
-				(name "RESET"
+				(name "D1"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "34"
+				(number "22"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -22.86 12.7 0)
+				(length 5.08)
+				(name "D3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "23"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -22.86 7.62 0)
+				(length 5.08)
+				(name "D5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "24"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -22.86 2.54 0)
+				(length 5.08)
+				(name "D7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "25"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 22.86 -20.32 180)
+				(length 5.08)
+				(name "OP6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "26"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 22.86 -15.24 180)
+				(length 5.08)
+				(name "OP4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "27"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 22.86 -10.16 180)
+				(length 5.08)
+				(name "OP2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "28"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 22.86 -5.08 180)
+				(length 5.08)
+				(name "OP0"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "29"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 22.86 33.02 180)
+				(length 5.08)
+				(name "TXDA"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "30"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 22.86 35.56 180)
+				(length 5.08)
+				(name "RXDA"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "31"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -444,16 +672,16 @@
 				)
 			)
 			(pin input line
-				(at 22.86 35.56 180)
+				(at -22.86 -15.24 0)
 				(length 5.08)
-				(name "RXDA"
+				(name "RESET"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "31"
+				(number "34"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -461,89 +689,17 @@
 					)
 				)
 			)
-			(pin output line
-				(at 22.86 33.02 180)
+			(pin input inverted
+				(at -22.86 -5.08 0)
 				(length 5.08)
-				(name "TXDA"
+				(name "~{CS}"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "30"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at 22.86 27.94 180)
-				(length 5.08)
-				(name "RXDB"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "10"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at 22.86 25.4 180)
-				(length 5.08)
-				(name "TXDB"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "11"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at 22.86 17.78 180)
-				(length 5.08)
-				(name "IP0"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "7"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at 22.86 15.24 180)
-				(length 5.08)
-				(name "IP1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "4"
+				(number "35"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -570,34 +726,16 @@
 				)
 			)
 			(pin input line
-				(at 22.86 10.16 180)
+				(at 22.86 2.54 180)
 				(length 5.08)
-				(name "IP3"
+				(name "IP6/~{IACK}"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at 22.86 7.62 180)
-				(length 5.08)
-				(name "IP4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "39"
+				(number "37"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -624,16 +762,16 @@
 				)
 			)
 			(pin input line
-				(at 22.86 2.54 180)
+				(at 22.86 7.62 180)
 				(length 5.08)
-				(name "IP6/~{IACK}"
+				(name "IP4"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "37"
+				(number "39"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -641,143 +779,17 @@
 					)
 				)
 			)
-			(pin output line
-				(at 22.86 -5.08 180)
+			(pin power_in line
+				(at 0 45.72 270)
 				(length 5.08)
-				(name "OP0"
+				(name "VCC"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "29"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at 22.86 -7.62 180)
-				(length 5.08)
-				(name "OP1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "12"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at 22.86 -10.16 180)
-				(length 5.08)
-				(name "OP2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "28"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at 22.86 -12.7 180)
-				(length 5.08)
-				(name "OP3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "13"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at 22.86 -15.24 180)
-				(length 5.08)
-				(name "OP4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "27"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at 22.86 -17.78 180)
-				(length 5.08)
-				(name "OP5"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "14"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at 22.86 -20.32 180)
-				(length 5.08)
-				(name "OP6"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "26"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at 22.86 -22.86 180)
-				(length 5.08)
-				(name "OP7"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "15"
+				(number "40"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -786,5 +798,6 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 )

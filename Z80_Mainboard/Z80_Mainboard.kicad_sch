@@ -1264,7 +1264,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "8a74ef10-bbf7-4f57-aba9-0f45f62f38e0")
-		(property "Sheetname" "UART"
+		(property "Sheetname" "UART &S Sound Interface"
 			(at 177.8 126.2884 0)
 			(show_name yes)
 			(do_not_autoplace no)
