@@ -3539,7 +3539,7 @@
 	)
 	(rectangle
 		(start 88.9 139.7)
-		(end 149.86 190.5)
+		(end 158.75 190.5)
 		(stroke
 			(width 0.254)
 			(type solid)
@@ -3604,6 +3604,16 @@
 			)
 		)
 		(uuid "1f9a418d-d717-44e8-b153-1feb89f9bf32")
+	)
+	(text "CPLD1, CPLD2 for future use."
+		(exclude_from_sim no)
+		(at 179.07 101.346 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "396712b6-a870-4090-a4e5-e108f702e9ed")
 	)
 	(text "SW500: Reichelt Taster 9302 oder 9303"
 		(exclude_from_sim no)
@@ -3834,12 +3844,24 @@
 		(uuid "db48ac60-02ad-4acc-87e1-aa4085cf0ca8")
 	)
 	(no_connect
+		(at 58.42 105.41)
+		(uuid "1af5c8a7-608c-45c1-8ffb-87cee21f5512")
+	)
+	(no_connect
 		(at 33.02 82.55)
 		(uuid "1d519cf3-3c8e-41ba-a296-37d0dbfe46be")
 	)
 	(no_connect
+		(at 58.42 90.17)
+		(uuid "202b8f91-1a41-4d71-b838-bcde6f14338e")
+	)
+	(no_connect
 		(at 119.38 170.18)
 		(uuid "2bcfef73-528e-4ac1-a517-a8e2c46bdd09")
+	)
+	(no_connect
+		(at 58.42 92.71)
+		(uuid "3870f1e6-3145-4966-ae2d-913190d0f964")
 	)
 	(no_connect
 		(at 69.85 149.86)
@@ -3854,8 +3876,20 @@
 		(uuid "6f02da89-32c0-4762-8652-8040c5d1ba56")
 	)
 	(no_connect
+		(at 58.42 95.25)
+		(uuid "7b4e014f-34e8-48c1-b248-af2b0a3cc697")
+	)
+	(no_connect
+		(at 58.42 85.09)
+		(uuid "7cdca3a3-34d6-4187-9034-be173632aec5")
+	)
+	(no_connect
 		(at 17.78 34.29)
 		(uuid "7ddafb5d-e453-4260-8985-b9d77b44331e")
+	)
+	(no_connect
+		(at 58.42 97.79)
+		(uuid "8d30baf0-40ce-45a8-aa84-18cbb7c84dc3")
 	)
 	(no_connect
 		(at 130.81 35.56)
@@ -3874,8 +3908,20 @@
 		(uuid "d057957e-981c-49da-bf97-088241b17b7e")
 	)
 	(no_connect
+		(at 58.42 82.55)
+		(uuid "d325fb09-1ed0-405a-aead-5461b6cc9b85")
+	)
+	(no_connect
+		(at 58.42 87.63)
+		(uuid "e3bd2ee4-b879-4ead-82e6-114edd3244bd")
+	)
+	(no_connect
 		(at 132.08 167.64)
 		(uuid "f76cc502-3289-45e0-a5c2-1c943fe31cc8")
+	)
+	(no_connect
+		(at 58.42 102.87)
+		(uuid "fb661488-4386-48ce-a2fd-392028a13076")
 	)
 	(wire
 		(pts
@@ -5791,8 +5837,8 @@
 			)
 		)
 	)
-	(global_label "~{SYS_WR}"
-		(shape output)
+	(global_label "CPLD1"
+		(shape bidirectional)
 		(at 247.65 81.28 0)
 		(fields_autoplaced yes)
 		(effects
@@ -5803,7 +5849,7 @@
 		)
 		(uuid "82347fd0-687e-4c8d-bbd0-7f04e0184d27")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 257.8318 81.28 0)
+			(at 257.7941 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6199,8 +6245,8 @@
 			)
 		)
 	)
-	(global_label "~{SYS_RD}"
-		(shape output)
+	(global_label "CPLD2"
+		(shape bidirectional)
 		(at 179.07 81.28 180)
 		(fields_autoplaced yes)
 		(effects
@@ -6211,7 +6257,7 @@
 		)
 		(uuid "e2b241a9-4c18-4446-808a-5098a8011c50")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 169.0696 81.28 0)
+			(at 168.9259 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9093,8 +9139,8 @@
 				)
 			)
 		)
-		(property "Value" "Wannenstecker 10pol"
-			(at 133.604 158.242 0)
+		(property "Value" "Box Header vertical 10pol white"
+			(at 139.192 158.242 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9128,6 +9174,16 @@
 		(property "Description" "Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 124.46 167.64 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
+			(at 124.46 167.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

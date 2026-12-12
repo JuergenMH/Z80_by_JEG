@@ -3807,6 +3807,16 @@
 		)
 		(uuid "2379b6e3-757f-428c-afc2-596e12d91345")
 	)
+	(text "CPLD1, CPLD2 for future use."
+		(exclude_from_sim no)
+		(at 71.628 117.094 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "24cd4e06-fe69-4fd5-bba6-bfb64f8d81fc")
+	)
 	(text "from CPLD"
 		(exclude_from_sim no)
 		(at 169.672 89.916 0)
@@ -3944,12 +3954,6 @@
 		(uuid "b3c057fa-f927-42b6-a4af-94b451234255")
 	)
 	(junction
-		(at 64.77 111.76)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b8d3480c-8740-4a85-9ccb-2fe0b911251c")
-	)
-	(junction
 		(at 167.64 25.4)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3966,12 +3970,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e971ef7c-5413-47c0-babc-96dbc11e7cfd")
-	)
-	(junction
-		(at 80.01 111.76)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f9354d6c-bb14-4f1c-8308-ba75a40628f8")
 	)
 	(no_connect
 		(at 118.11 78.74)
@@ -5072,7 +5070,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 111.76) (xy 81.28 111.76)
+			(xy 78.74 111.76) (xy 81.28 111.76)
 		)
 		(stroke
 			(width 0)
@@ -5099,16 +5097,6 @@
 			(type default)
 		)
 		(uuid "03be2356-547f-4fa4-a7a6-da7cfc0aa2d4")
-	)
-	(wire
-		(pts
-			(xy 78.74 111.76) (xy 80.01 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "06abac73-f9d9-4f21-8a3b-e3c1f18fe8f2")
 	)
 	(bus
 		(pts
@@ -5229,16 +5217,6 @@
 			(type default)
 		)
 		(uuid "18c6b242-686a-479e-b114-8fa24d6fda7c")
-	)
-	(wire
-		(pts
-			(xy 64.77 109.22) (xy 64.77 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "18d56e8c-0a25-42e2-9411-d63ed4be5a38")
 	)
 	(wire
 		(pts
@@ -5529,16 +5507,6 @@
 			(type default)
 		)
 		(uuid "379a3878-a8eb-40f1-80ba-dafbdadb3659")
-	)
-	(wire
-		(pts
-			(xy 64.77 111.76) (xy 66.04 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "38ed7c1f-d1ad-47cf-ba70-f85ad3c5901f")
 	)
 	(wire
 		(pts
@@ -5892,23 +5860,13 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 109.22) (xy 80.01 111.76)
+			(xy 62.23 109.22) (xy 66.04 109.22)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5ff29984-61bb-4c19-9238-63377e8bffc7")
-	)
-	(wire
-		(pts
-			(xy 78.74 109.22) (xy 80.01 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "64dbc033-0d87-4485-8fcb-a958e9953535")
+		(uuid "632c2edc-e667-4d6d-b582-344e1da88263")
 	)
 	(wire
 		(pts
@@ -5952,7 +5910,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 111.76) (xy 64.77 111.76)
+			(xy 63.5 111.76) (xy 66.04 111.76)
 		)
 		(stroke
 			(width 0)
@@ -6242,6 +6200,16 @@
 	)
 	(wire
 		(pts
+			(xy 78.74 109.22) (xy 82.55 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f0e2604-f0cb-4468-88de-b78def6b5e6a")
+	)
+	(wire
+		(pts
 			(xy 143.51 53.34) (xy 153.67 53.34)
 		)
 		(stroke
@@ -6459,16 +6427,6 @@
 			(type default)
 		)
 		(uuid "c3148c6d-ee0b-46e7-b2fc-a31fe8b3c13a")
-	)
-	(wire
-		(pts
-			(xy 66.04 109.22) (xy 64.77 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c3bb562c-4e60-4a07-8a2f-bf4be66b8d22")
 	)
 	(wire
 		(pts
@@ -8578,7 +8536,7 @@
 			)
 		)
 	)
-	(global_label "~{SYS_RD}"
+	(global_label "~{CPU_RD}"
 		(shape input)
 		(at 215.9 73.66 0)
 		(fields_autoplaced yes)
@@ -8592,7 +8550,7 @@
 		)
 		(uuid "3f129c1e-a462-4e1d-b5f2-e4819de30f85")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 226.3764 73.66 0)
+			(at 226.7393 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8754,6 +8712,30 @@
 			)
 		)
 	)
+	(global_label "CPLD2"
+		(shape bidirectional)
+		(at 82.55 109.22 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5d225547-2dbf-460a-8721-9ebba0ce1d8f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 92.6941 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "CPU_A11"
 		(shape output)
 		(at 25.4 132.08 180)
@@ -8780,7 +8762,7 @@
 			)
 		)
 	)
-	(global_label "~{CS_RAM}"
+	(global_label "~{RAM_CS}"
 		(shape input)
 		(at 215.9 68.58 0)
 		(fields_autoplaced yes)
@@ -9184,7 +9166,7 @@
 			)
 		)
 	)
-	(global_label "~{SYS_RD}"
+	(global_label "~{CPU_RD}"
 		(shape input)
 		(at 236.22 93.98 180)
 		(fields_autoplaced yes)
@@ -9198,7 +9180,7 @@
 		)
 		(uuid "cfe58cf1-9b84-43f6-9008-853afc6e2fa0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 225.7436 93.98 0)
+			(at 225.3807 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9336,7 +9318,7 @@
 			)
 		)
 	)
-	(global_label "~{SYS_WR}"
+	(global_label "~{CPU_WR}"
 		(shape input)
 		(at 215.9 78.74 0)
 		(fields_autoplaced yes)
@@ -9350,7 +9332,7 @@
 		)
 		(uuid "daaf3a39-f554-4e7e-8ad0-c091064ebe15")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 226.5578 78.74 0)
+			(at 226.9207 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9461,6 +9443,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "CPLD1"
+		(shape bidirectional)
+		(at 62.23 109.22 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f29fd0aa-3d8b-489d-a46d-06714111e2f4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 52.0859 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -9874,7 +9880,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "efd47bbb-8d06-474c-8889-c6b2116ff379")
+			(uuid "efd47bbb-8d06-474c-8889-c6b2116ff37a")
 		)
 		(instances
 			(project "Z80_Mainboard"
@@ -10265,7 +10271,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "efd47bbb-8d06-474c-8889-c6b2116ff379")
+			(uuid "efd47bbb-8d06-474c-8889-c6b2116ff37b")
 		)
 		(instances
 			(project "Z80_Mainboard"
@@ -10625,7 +10631,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "1a7d187c-d493-4a8c-87ec-7dd78730e47b")
+			(uuid "1a7d187c-d493-4a8c-87ec-7dd78730e47c")
 		)
 		(instances
 			(project "Z80_Mainboard"
@@ -11142,7 +11148,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "1a7d187c-d493-4a8c-87ec-7dd78730e47b")
+			(uuid "1a7d187c-d493-4a8c-87ec-7dd78730e47d")
 		)
 		(instances
 			(project "Z80_Mainboard"
