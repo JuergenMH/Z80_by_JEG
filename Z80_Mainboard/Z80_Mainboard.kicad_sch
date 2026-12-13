@@ -13,9 +13,9 @@
 		(comment 2 "Author: Jürgen Eggeling")
 	)
 	(lib_symbols)
-	(text "Main CPLD, Reset and clock generation"
+	(text "Power, reset, clock & glue logic"
 		(exclude_from_sim no)
-		(at 146.558 81.788 0)
+		(at 59.69 81.28 0)
 		(effects
 			(font
 				(size 2 2)
@@ -61,19 +61,7 @@
 		)
 		(uuid "941d2943-81b4-4687-9321-43b72e4c3d4a")
 	)
-	(text "+5V Switching regulator circuit"
-		(exclude_from_sim no)
-		(at 62.23 81.534 0)
-		(effects
-			(font
-				(size 2 2)
-				(thickness 0.4)
-				(bold yes)
-			)
-		)
-		(uuid "9ae86786-fa57-409b-a8cd-261aab4709c8")
-	)
-	(text_box "Signal name conventsions:\n\n- All signal names are in upper case\n- Names starting with CPU_ comes from the Z80 CPU\n- Names starting with SYS_ comes from the CPLD\n- Names starting with UART_ are related to the double UART chip\n- Names starting with PIO_ are related to the PIO 71055"
+	(text_box "Signal name conventsions:\n\n- All signal names are in upper case\n- Names starting with CPU_ comes from the Z80 CPU\n- Names starting with SYS_ comes from the CPLD\n- Names starting with UART_ are related to the double UART chip\n- Names starting with PIO_ are related to the PIO 71055\n\nComponent annotation starts with 100 on first sub sheet,\nfollowed by 200 on the second and so on."
 		(exclude_from_sim no)
 		(at 203.2 25.4 0)
 		(size 76.2 50.8)
@@ -2097,7 +2085,7 @@
 		)
 	)
 	(image
-		(at 149.86 50.8)
+		(at 62.992 50.292)
 		(scale 0.611297)
 		(uuid "30bc6afe-bfaf-4c62-8324-d8395dce64cb")
 		(data "/9j/4AAQSkZJRgABAQEBLAEsAAD/2wBDAAMCAgMCAgMDAwMEAwMEBQgFBQQEBQoHBwYIDAoMDAsK"
@@ -8572,6 +8560,12 @@
 		)
 	)
 	(group ""
+		(uuid "4c1fa7b0-1d7b-4c78-9973-af543f5fd037")
+		(members "24400bdd-df65-4ed8-b818-c0b0db6dfc9c" "30bc6afe-bfaf-4c62-8324-d8395dce64cb"
+			"fa1ab487-706b-49d4-94b7-87df03cd958f"
+		)
+	)
+	(group ""
 		(uuid "8432665b-8a99-4865-ba46-9e940b4d6578")
 		(members "7c651d40-93f1-4091-a48d-cc5418babb3f" "912e77be-8a1b-4b38-b87c-5d1fdf0d4bd2"
 			"e4a39339-a675-4293-80d7-eb2361080e54"
@@ -8581,12 +8575,6 @@
 		(uuid "fc506081-b3d0-4e78-b0f9-e5d32b49a35a")
 		(members "16339f5d-37f8-4af2-911a-4e1a5e9f24f5" "75ac364d-2db6-4aa6-98d1-fa425681150c"
 			"8a74ef10-bbf7-4f57-aba9-0f45f62f38e0"
-		)
-	)
-	(group ""
-		(uuid "fd80a002-9a72-4396-a467-10413627b832")
-		(members "24400bdd-df65-4ed8-b818-c0b0db6dfc9c" "30bc6afe-bfaf-4c62-8324-d8395dce64cb"
-			"fa1ab487-706b-49d4-94b7-87df03cd958f"
 		)
 	)
 	(sheet
@@ -8630,7 +8618,7 @@
 		(instances
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458"
-					(page "4")
+					(page "3")
 				)
 			)
 		)
@@ -8651,7 +8639,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "8a74ef10-bbf7-4f57-aba9-0f45f62f38e0")
-		(property "Sheetname" "UART &S Sound Interface"
+		(property "Sheetname" "UART & Sound Interface"
 			(at 111.76 100.8884 0)
 			(show_name yes)
 			(do_not_autoplace no)
@@ -8676,7 +8664,7 @@
 		(instances
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458"
-					(page "5")
+					(page "4")
 				)
 			)
 		)
@@ -8697,7 +8685,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "adcda9c5-a4f4-477b-a74b-4e995c2c7c42")
-		(property "Sheetname" "PIO & Hex-Interface"
+		(property "Sheetname" "PIO & User Port connectors"
 			(at 198.12 100.8884 0)
 			(show_name yes)
 			(do_not_autoplace no)
@@ -8722,59 +8710,13 @@
 		(instances
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458"
-					(page "6")
+					(page "5")
 				)
 			)
 		)
 	)
 	(sheet
-		(at 25.4 25.4)
-		(size 76.2 50.8)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "b4ff6e65-fc40-4ebd-8d5f-0f2b1dc9ba92")
-		(property "Sheetname" "Power"
-			(at 25.4 24.6884 0)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "power.kicad_sch"
-			(at 25.4 76.7846 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "Z80_Mainboard"
-				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458"
-					(page "2")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 111.76 25.4)
+		(at 24.892 24.892)
 		(size 76.2 50.8)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8789,8 +8731,8 @@
 			(color 0 0 0 0)
 		)
 		(uuid "fa1ab487-706b-49d4-94b7-87df03cd958f")
-		(property "Sheetname" "Reset, Clock, Glue-Logic"
-			(at 111.76 24.6884 0)
+		(property "Sheetname" "Clk, Reset, Glue and Power"
+			(at 24.892 24.1804 0)
 			(show_name yes)
 			(do_not_autoplace no)
 			(effects
@@ -8801,7 +8743,7 @@
 			)
 		)
 		(property "Sheetfile" "CPU.kicad_sch"
-			(at 111.76 76.7846 0)
+			(at 24.892 76.2766 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8814,7 +8756,7 @@
 		(instances
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458"
-					(page "3")
+					(page "2")
 				)
 			)
 		)

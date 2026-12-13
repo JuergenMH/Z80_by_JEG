@@ -655,7 +655,7 @@
     "page_layout_descr_file": ""
   },
   "schematic": {
-    "annotate_start_num": 599,
+    "annotate_start_num": 399,
     "annotation": {
       "method": 0,
       "sort_order": 0
@@ -767,7 +767,7 @@
         "uuid": "e6d8484d-2bb5-441d-9b2b-e37a9f2fa458"
       }
     ],
-    "used_designators": "#PWR1-59,#PWR107,#PWR109-126,#PWR300-335,#PWR400-415,#PWR500-537,#PWR600-617,C1-17,C300-311,C400-403,C500-509,C600-602,D1-4,D500-504,D600-601,J1-2,J4,J101,J103,J300-301,J400-403,J500-508,J600-602,JP1-2,JP4,JP300-301,P1-2,R1-14,R103,R105,R300-302,R500-505,R600-605,RN1-2,RN500-502,RN600,SW1-4,SW300-301,SW500-502,SW600,U1-12,U102,U300-308,U400-402,U500-504,U600-602,Y1-2,Y4,Y301",
+    "used_designators": "#FLG100-102,#FLG200-201,#FLG600-603,#PWR1-59,#PWR100-128,#PWR200-244,#PWR300-335,#PWR400-415,#PWR500-537,#PWR600-617,C1-17,C100-110,C200-214,C300-311,C400-403,C500-509,C600-608,D1-4,D100-101,D200-201,D300-304,D500-504,D600-603,J1-2,J4,J100-101,J103,J200-202,J300-305,J400-403,J500-508,J600-604,JP1-2,JP4,JP100,JP200,JP300-301,L100,L200,L600-601,P1-2,R1-14,R100-101,R103,R105,R200-201,R300-304,R500-505,R600-605,RN1-2,RN300-301,RN500-502,RN600,SW1-4,SW100,SW200,SW300-301,SW500-502,SW600,U1-12,U100-105,U200-208,U300-308,U400-402,U500-504,U600-602,Y1-2,Y4,Y301",
     "variants": []
   },
   "sheets": [
@@ -776,12 +776,8 @@
       "Z80_Mainboard"
     ],
     [
-      "b4ff6e65-fc40-4ebd-8d5f-0f2b1dc9ba92",
-      "Power"
-    ],
-    [
       "fa1ab487-706b-49d4-94b7-87df03cd958f",
-      "Reset, Clock, Glue-Logic"
+      "Clk, Reset, Glue and Power"
     ],
     [
       "7c651d40-93f1-4091-a48d-cc5418babb3f",
@@ -789,11 +785,11 @@
     ],
     [
       "8a74ef10-bbf7-4f57-aba9-0f45f62f38e0",
-      "UART &S Sound Interface"
+      "UART & Sound Interface"
     ],
     [
       "adcda9c5-a4f4-477b-a74b-4e995c2c7c42",
-      "PIO & Hex-Interface"
+      "PIO & User Port connectors"
     ]
   ],
   "text_variables": {},
