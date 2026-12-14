@@ -4827,7 +4827,7 @@
 	)
 	(text "CPLD1, CPLD2 for future use."
 		(exclude_from_sim no)
-		(at 179.07 101.346 0)
+		(at 249.428 87.884 0)
 		(effects
 			(font
 				(size 1.27 1.27)
