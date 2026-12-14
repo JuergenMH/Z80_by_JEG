@@ -8560,12 +8560,6 @@
 		)
 	)
 	(group ""
-		(uuid "4c1fa7b0-1d7b-4c78-9973-af543f5fd037")
-		(members "24400bdd-df65-4ed8-b818-c0b0db6dfc9c" "30bc6afe-bfaf-4c62-8324-d8395dce64cb"
-			"fa1ab487-706b-49d4-94b7-87df03cd958f"
-		)
-	)
-	(group ""
 		(uuid "8432665b-8a99-4865-ba46-9e940b4d6578")
 		(members "7c651d40-93f1-4091-a48d-cc5418babb3f" "912e77be-8a1b-4b38-b87c-5d1fdf0d4bd2"
 			"e4a39339-a675-4293-80d7-eb2361080e54"
@@ -8742,7 +8736,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "CPU.kicad_sch"
+		(property "Sheetfile" "PWR_RES_GLUE.kicad_sch"
 			(at 24.892 76.2766 0)
 			(show_name no)
 			(do_not_autoplace no)

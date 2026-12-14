@@ -4512,14 +4512,178 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Interface_USB:FT232RL"
+		(symbol "Switch:SW_Push"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U501"
-				(at 4.6833 26.67 0)
+			(property "Reference" "SW"
+				(at 1.27 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "SW_Push"
+				(at 0 -1.524 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Push button switch, generic, two pins"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "switch normally-open pushbutton push-button"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SW_Push_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Z80_Mainboard:FT232RL"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U301"
+				(at 1.27 8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -4530,7 +4694,7 @@
 				)
 			)
 			(property "Value" "FT232RL"
-				(at 4.6833 24.13 0)
+				(at -1.778 6.604 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -5118,171 +5282,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Switch:SW_Push"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "SW"
-				(at 1.27 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "SW_Push"
-				(at 0 -1.524 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Push button switch, generic, two pins"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "switch normally-open pushbutton push-button"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SW_Push_0_1"
-				(circle
-					(center -2.032 0)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 1.27) (xy 0 3.048)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.032 0)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 1.27) (xy -2.54 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "XR88C681_UART:XR88C681"
+		(symbol "Z80_Mainboard:XR88C681"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -9131,7 +9131,7 @@
 			)
 		)
 	)
-	(global_label "~{CPU_INT}"
+	(global_label "~{UART_INT}"
 		(shape output)
 		(at 33.02 85.09 180)
 		(fields_autoplaced yes)
@@ -9143,7 +9143,7 @@
 		)
 		(uuid "4faca4bf-fbe6-474d-96c0-27c64d65373c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 22.2938 85.09 0)
+			(at 21.5076 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10025,166 +10025,6 @@
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0"
 					(reference "C304")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Interface_USB:FT232RL")
-		(at 167.64 49.53 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "22fc8244-e426-4be6-98f1-52d80c06e528")
-		(property "Reference" "U301"
-			(at 166.37 40.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "FT232RL"
-			(at 169.418 42.926 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_SO:SSOP-28_5.3x10.2mm_P0.65mm"
-			(at 139.7 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ftdichip.com/Support/Documents/DataSheets/ICs/DS_FT232R.pdf"
-			(at 167.64 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "USB to Serial Interface, SSOP-28"
-			(at 167.64 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "094f1264-0e49-4ba7-9da1-bd01777c013e")
-		)
-		(pin "5"
-			(uuid "a1bcced4-54b6-47b6-83ab-6d6bf652b53f")
-		)
-		(pin "3"
-			(uuid "af4ede80-f3e2-4548-9e91-613d03a3e8ec")
-		)
-		(pin "4"
-			(uuid "2430d131-4a5f-40fd-8466-cb58fb83e031")
-		)
-		(pin "1"
-			(uuid "385cb371-0b63-413e-ac04-b0b368ffd832")
-		)
-		(pin "6"
-			(uuid "9210c44f-ed7b-48a6-ab65-59595f83a81c")
-		)
-		(pin "11"
-			(uuid "34df0ca8-387a-44dd-8615-9e1b8f93c573")
-		)
-		(pin "19"
-			(uuid "7d31c1dd-ac5a-47a7-91d8-04aa453c6376")
-		)
-		(pin "7"
-			(uuid "4e77e4b7-8411-47e5-8d75-b60886450f95")
-		)
-		(pin "20"
-			(uuid "16d00d59-5097-4928-b7c6-88c55062d4a0")
-		)
-		(pin "22"
-			(uuid "6c9558fe-98f8-4a10-ac28-b0436e2e2ff5")
-		)
-		(pin "26"
-			(uuid "89bd484d-0ecd-41b4-8252-b1324e26965f")
-		)
-		(pin "16"
-			(uuid "43fa6ef4-05de-43b3-a809-e59bfa22fb22")
-		)
-		(pin "12"
-			(uuid "c747287a-96ba-4d7c-af94-5fb21cd5ca80")
-		)
-		(pin "27"
-			(uuid "1632029e-1ac3-4419-b5ee-6053cf2e88c5")
-		)
-		(pin "28"
-			(uuid "cc549c40-a50b-47cb-8de7-39038a8cf2bc")
-		)
-		(pin "25"
-			(uuid "e53f0d44-1fe7-4424-a443-ce47006e6aac")
-		)
-		(pin "13"
-			(uuid "67813d05-bb1e-4206-8af2-0a4c5b1c97fb")
-		)
-		(pin "15"
-			(uuid "067e2ef2-105f-44bb-a2e1-3403a0b89ad8")
-		)
-		(pin "9"
-			(uuid "7a13b8be-7f5d-4b9f-ab37-611ec06d5aa1")
-		)
-		(pin "17"
-			(uuid "c05b3774-36e4-468c-8179-0942f2c8be6e")
-		)
-		(pin "21"
-			(uuid "5c36ae01-af64-4976-9de4-1c267fb55f74")
-		)
-		(pin "10"
-			(uuid "e72c7799-8522-4d83-9a38-ce976c0ef2a5")
-		)
-		(pin "23"
-			(uuid "586d2f6d-b5ac-40ed-8a43-3864ff6398d3")
-		)
-		(pin "14"
-			(uuid "e2e96847-ae61-480b-a4c1-6657c9c2b7ef")
-		)
-		(pin "18"
-			(uuid "1d692d0c-d245-4990-8042-89a8f0128b8e")
-		)
-		(pin "8"
-			(uuid "a1e0881e-3750-468e-8c4d-1db600013dca")
-		)
-		(pin "24"
-			(uuid "612cafe2-5c3e-483f-97aa-93e5412276a2")
-		)
-		(instances
-			(project "Z80_Mainboard"
-				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0"
-					(reference "U301")
 					(unit 1)
 				)
 			)
@@ -12070,6 +11910,166 @@
 		)
 	)
 	(symbol
+		(lib_id "Z80_Mainboard:FT232RL")
+		(at 167.64 49.53 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7fbaa04c-e543-4492-b008-46eb7bc05e73")
+		(property "Reference" "U401"
+			(at 165.608 37.338 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "FT232RL"
+			(at 168.656 39.624 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SO:SSOP-28_5.3x10.2mm_P0.65mm"
+			(at 139.7 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ftdichip.com/Support/Documents/DataSheets/ICs/DS_FT232R.pdf"
+			(at 167.64 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "USB to Serial Interface, SSOP-28"
+			(at 167.64 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "8"
+			(uuid "a095cd80-890e-49be-a46e-f7d13f11ebd8")
+		)
+		(pin "13"
+			(uuid "5a7f356e-e43f-4917-b4cf-c68cbb163fc3")
+		)
+		(pin "14"
+			(uuid "9538660f-75e4-4e73-bacf-b6322cde8fe8")
+		)
+		(pin "15"
+			(uuid "ca42326f-5a90-436f-811e-10251fe5be63")
+		)
+		(pin "16"
+			(uuid "37d5fec1-b77c-47b6-b0a4-8be04dd8e787")
+		)
+		(pin "2"
+			(uuid "eae93274-4145-4b80-9b63-3dd9aa37e5d7")
+		)
+		(pin "6"
+			(uuid "44c8c4db-cd84-4625-a8eb-c383156ee341")
+		)
+		(pin "3"
+			(uuid "ca3f957e-8438-4e57-b56f-0550c634fbd4")
+		)
+		(pin "12"
+			(uuid "b8324ad6-f58c-4497-9ce0-d0de23a9d989")
+		)
+		(pin "7"
+			(uuid "69243b35-0334-40d1-9a5d-9fa26905da5a")
+		)
+		(pin "5"
+			(uuid "a553fa55-326a-4039-957e-14782f07607c")
+		)
+		(pin "9"
+			(uuid "93ea2b9b-b242-476e-84f5-2b3c5c18971d")
+		)
+		(pin "10"
+			(uuid "48d7845b-5f70-46af-bddb-bf9782899524")
+		)
+		(pin "11"
+			(uuid "485e5823-e4b3-4860-a773-87ec81dd5fd7")
+		)
+		(pin "4"
+			(uuid "e6212d28-2147-4906-9e68-fb34a711ba30")
+		)
+		(pin "1"
+			(uuid "59cf06f1-4131-4807-a4a0-c41d97647e1d")
+		)
+		(pin "18"
+			(uuid "a7535868-0669-4628-8730-3931002b7982")
+		)
+		(pin "22"
+			(uuid "58c9ef8e-c4f2-46e3-8223-f11525e8f08b")
+		)
+		(pin "20"
+			(uuid "52f7b5ef-a8f3-49a8-b67e-acac2653c2b2")
+		)
+		(pin "28"
+			(uuid "1a3f177b-55c6-4e05-8985-2ac5f6ebbb91")
+		)
+		(pin "17"
+			(uuid "b4fa199d-2d8a-42e3-8ce2-c0f6ab9a4a96")
+		)
+		(pin "24"
+			(uuid "8f56b421-b92b-4f0d-b0a6-67732bbb503f")
+		)
+		(pin "21"
+			(uuid "9e786b03-d4cb-45a0-ab4c-fc9267093e73")
+		)
+		(pin "25"
+			(uuid "d9b8b4ad-ebfb-49a1-a599-8a6c2992d090")
+		)
+		(pin "27"
+			(uuid "8ce0219b-cf10-48a6-a259-e902f33e1dea")
+		)
+		(pin "23"
+			(uuid "35fac592-72da-4c3c-b193-adfd32befbd9")
+		)
+		(pin "19"
+			(uuid "b5a4ec07-cece-4100-aa66-719271fa48aa")
+		)
+		(pin "26"
+			(uuid "4c2da2ec-175c-4d97-8739-0b2c141b1666")
+		)
+		(instances
+			(project "Z80_Mainboard"
+				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0"
+					(reference "U401")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:Conn_01x07_Socket")
 		(at 104.14 170.18 0)
 		(unit 1)
@@ -13331,7 +13331,7 @@
 		)
 	)
 	(symbol
-		(lib_id "XR88C681_UART:XR88C681")
+		(lib_id "Z80_Mainboard:XR88C681")
 		(at 62.23 72.39 0)
 		(unit 1)
 		(body_style 1)
@@ -13388,6 +13388,16 @@
 		(property "Description" "Dual Universal Asynchronous Receiver/Transmitter (DUART), DIP-40"
 			(at 62.23 72.39 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
+			(at 62.23 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

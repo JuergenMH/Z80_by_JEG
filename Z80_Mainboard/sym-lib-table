@@ -1,5 +1,4 @@
 (sym_lib_table
 	(version 7)
-	(lib (name "CPLD_UART") (type "KiCad") (uri "${KIPRJMOD}/Libraries") (options "") (descr ""))
-	(lib (name "XR88C681_UART") (type "KiCad") (uri "C:/Users/juerg/Documents/_Workspaces/Z80_by_JEG/Z80_Mainboard") (options "") (descr ""))
+	(lib (name "Z80_Mainboard") (type "KiCad") (uri "${KIPRJMOD}/Z80_Mainboard.kicad_sym") (options "") (descr ""))
 )
