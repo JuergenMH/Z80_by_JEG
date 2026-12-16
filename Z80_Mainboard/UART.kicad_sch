@@ -6610,12 +6610,6 @@
 		(uuid "13d54e2d-4c05-4f84-b976-e7ee6d5d4818")
 	)
 	(junction
-		(at 172.72 92.71)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "14736a8d-604c-4348-9e1d-b102838796a8")
-	)
-	(junction
 		(at 106.68 62.23)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6662,6 +6656,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6cddcdbb-e0e8-4ed2-8c5a-31538f357ad7")
+	)
+	(junction
+		(at 172.72 92.71)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7dc0c5e1-656e-4490-9343-ba033266e8ea")
 	)
 	(junction
 		(at 170.18 22.86)
@@ -7077,6 +7077,16 @@
 	)
 	(wire
 		(pts
+			(xy 172.72 92.71) (xy 173.99 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11aac5cd-fb16-4ae2-a193-30ef2f8f2565")
+	)
+	(wire
+		(pts
 			(xy 33.02 54.61) (xy 39.37 54.61)
 		)
 		(stroke
@@ -7417,6 +7427,16 @@
 	)
 	(wire
 		(pts
+			(xy 48.26 26.67) (xy 52.07 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41c48ee2-b97c-4ffd-bd4b-3965c315abf9")
+	)
+	(wire
+		(pts
 			(xy 33.02 57.15) (xy 39.37 57.15)
 		)
 		(stroke
@@ -7547,6 +7567,16 @@
 	)
 	(wire
 		(pts
+			(xy 187.96 31.75) (xy 190.5 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52746e38-c6d7-44c6-b31e-3cee75554e13")
+	)
+	(wire
+		(pts
 			(xy 241.3 46.99) (xy 243.84 46.99)
 		)
 		(stroke
@@ -7577,6 +7607,16 @@
 	)
 	(wire
 		(pts
+			(xy 59.69 26.67) (xy 62.23 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56d9c59f-6a7f-4577-90ad-c5037a64cea8")
+	)
+	(wire
+		(pts
 			(xy 170.18 22.86) (xy 172.72 22.86)
 		)
 		(stroke
@@ -7604,16 +7644,6 @@
 			(type default)
 		)
 		(uuid "579d76d0-821e-4a20-9324-00028107b9f2")
-	)
-	(wire
-		(pts
-			(xy 187.96 31.75) (xy 190.5 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "59ffdad4-f237-4327-9bd0-ff9b5e2ab7c6")
 	)
 	(wire
 		(pts
@@ -7687,16 +7717,6 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 92.71) (xy 175.26 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "62d38d94-6e93-4351-9442-086df37f851c")
-	)
-	(wire
-		(pts
 			(xy 45.72 154.94) (xy 45.72 157.48)
 		)
 		(stroke
@@ -7724,6 +7744,16 @@
 			(type default)
 		)
 		(uuid "65a94eb7-47c5-4212-862f-bcac0f2bff94")
+	)
+	(wire
+		(pts
+			(xy 172.72 92.71) (xy 172.72 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66256891-1efb-4e29-bc21-297e62266858")
 	)
 	(wire
 		(pts
@@ -7864,16 +7894,6 @@
 			(type default)
 		)
 		(uuid "79b284cc-0b02-42f8-a35f-25f656a4ea76")
-	)
-	(wire
-		(pts
-			(xy 172.72 92.71) (xy 172.72 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7b03410f-73be-4353-8738-50db72c404ee")
 	)
 	(wire
 		(pts
@@ -8467,7 +8487,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 92.71) (xy 172.72 91.44)
+			(xy 172.72 91.44) (xy 172.72 92.71)
 		)
 		(stroke
 			(width 0)
@@ -9571,7 +9591,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "02681f1b-7840-4831-bfe8-beb6d283841a")
-		(property "Reference" "#PWR0328"
+		(property "Reference" "#PWR0330"
 			(at 266.7 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -9631,7 +9651,7 @@
 		(instances
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0"
-					(reference "#PWR0328")
+					(reference "#PWR0330")
 					(unit 1)
 				)
 			)
@@ -9648,7 +9668,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "04dd2751-8911-4467-bc3e-d3d8252c4c24")
-		(property "Reference" "C308"
+		(property "Reference" "C309"
 			(at 202.692 109.474 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9710,7 +9730,7 @@
 		(instances
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0"
-					(reference "C308")
+					(reference "C309")
 					(unit 1)
 				)
 			)
@@ -9728,7 +9748,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "07a989d4-6e27-4946-872e-bf38f5423ff8")
-		(property "Reference" "#PWR0303"
+		(property "Reference" "#PWR0305"
 			(at 81.28 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -9789,7 +9809,7 @@
 		(instances
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0"
-					(reference "#PWR0303")
+					(reference "#PWR0305")
 					(unit 1)
 				)
 			)
@@ -9807,7 +9827,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "196fea83-9e2d-4e4f-833c-c5af151c7e73")
-		(property "Reference" "#PWR0312"
+		(property "Reference" "#PWR0314"
 			(at 172.72 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -9867,7 +9887,7 @@
 		(instances
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0"
-					(reference "#PWR0312")
+					(reference "#PWR0314")
 					(unit 1)
 				)
 			)
@@ -9885,7 +9905,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2029a31a-c1ea-45a1-9ae9-83881ea02e71")
-		(property "Reference" "#PWR0327"
+		(property "Reference" "#PWR0329"
 			(at 259.08 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -9945,7 +9965,7 @@
 		(instances
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0"
-					(reference "#PWR0327")
+					(reference "#PWR0329")
 					(unit 1)
 				)
 			)
@@ -9953,7 +9973,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 179.07 92.71 90)
+		(at 194.31 31.75 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9962,8 +9982,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "20b2f733-877c-42e9-800f-45ae9501cde6")
-		(property "Reference" "C304"
-			(at 183.896 95.25 90)
+		(property "Reference" "C305"
+			(at 199.136 34.29 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9973,7 +9993,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 184.404 97.282 90)
+			(at 199.644 36.322 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9983,7 +10003,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 182.88 91.7448 0)
+			(at 198.12 30.7848 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9994,7 +10014,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 179.07 92.71 0)
+			(at 194.31 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10005,7 +10025,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 179.07 92.71 0)
+			(at 194.31 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10024,7 +10044,7 @@
 		(instances
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0"
-					(reference "C304")
+					(reference "C305")
 					(unit 1)
 				)
 			)
@@ -10148,7 +10168,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 182.88 92.71 90)
+		(at 198.12 31.75 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10158,8 +10178,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "31176dfb-f9d1-4237-97a9-295706fa457f")
-		(property "Reference" "#PWR0316"
-			(at 189.23 92.71 0)
+		(property "Reference" "#PWR0318"
+			(at 204.47 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10170,7 +10190,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 186.69 92.7099 90)
+			(at 201.93 31.7499 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10181,7 +10201,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 182.88 92.71 0)
+			(at 198.12 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10192,7 +10212,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 182.88 92.71 0)
+			(at 198.12 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10203,7 +10223,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 182.88 92.71 0)
+			(at 198.12 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10219,7 +10239,86 @@
 		(instances
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0"
-					(reference "#PWR0316")
+					(reference "#PWR0318")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 48.26 26.67 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "34610fa9-6937-487a-b0eb-d68a7a0c4ed1")
+		(property "Reference" "#PWR0300"
+			(at 41.91 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 44.45 26.6699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 48.26 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 48.26 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 48.26 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ae058d22-0d84-44cc-88c9-8b32b1cd7891")
+		)
+		(instances
+			(project "Z80_Mainboard"
+				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0"
+					(reference "#PWR0300")
 					(unit 1)
 				)
 			)
@@ -10236,7 +10335,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "34a99f19-e24b-48c6-81a6-129ce2e3d92d")
-		(property "Reference" "C306"
+		(property "Reference" "C307"
 			(at 200.406 123.444 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10298,7 +10397,7 @@
 		(instances
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0"
-					(reference "C306")
+					(reference "C307")
 					(unit 1)
 				)
 			)
@@ -10316,7 +10415,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "39eb20ad-ce76-4478-b8f7-ff85c64bda2e")
-		(property "Reference" "#PWR0300"
+		(property "Reference" "#PWR0301"
 			(at 53.34 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -10376,7 +10475,7 @@
 		(instances
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0"
-					(reference "#PWR0300")
+					(reference "#PWR0301")
 					(unit 1)
 				)
 			)
@@ -10497,7 +10596,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4e123d50-1359-4ec3-9a50-df7b7b1d2dc9")
-		(property "Reference" "#PWR0318"
+		(property "Reference" "#PWR0320"
 			(at 198.12 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -10557,7 +10656,7 @@
 		(instances
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0"
-					(reference "#PWR0318")
+					(reference "#PWR0320")
 					(unit 1)
 				)
 			)
@@ -10575,7 +10674,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4f96cc79-c342-4486-8adb-89363f0cdb0f")
-		(property "Reference" "#PWR0311"
+		(property "Reference" "#PWR0313"
 			(at 170.18 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -10635,7 +10734,7 @@
 		(instances
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0"
-					(reference "#PWR0311")
+					(reference "#PWR0313")
 					(unit 1)
 				)
 			)
@@ -10745,7 +10844,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5880a58d-5b91-4c99-96ba-3061c0f9978d")
-		(property "Reference" "#PWR0319"
+		(property "Reference" "#PWR0321"
 			(at 209.55 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -10806,7 +10905,7 @@
 		(instances
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0"
-					(reference "#PWR0319")
+					(reference "#PWR0321")
 					(unit 1)
 				)
 			)
@@ -10941,7 +11040,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "622719bf-33e4-49ef-bb61-511515fd8408")
-		(property "Reference" "#PWR0323"
+		(property "Reference" "#PWR0325"
 			(at 233.68 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -11001,7 +11100,7 @@
 		(instances
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0"
-					(reference "#PWR0323")
+					(reference "#PWR0325")
 					(unit 1)
 				)
 			)
@@ -11019,7 +11118,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "64028e44-ef5e-4971-9ade-6ba070ecae78")
-		(property "Reference" "#PWR0320"
+		(property "Reference" "#PWR0322"
 			(at 209.55 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -11080,7 +11179,7 @@
 		(instances
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0"
-					(reference "#PWR0320")
+					(reference "#PWR0322")
 					(unit 1)
 				)
 			)
@@ -11098,7 +11197,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "653812d6-0b8e-4c3b-a4de-faa5ed14818c")
-		(property "Reference" "#PWR0301"
+		(property "Reference" "#PWR0302"
 			(at 62.23 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -11158,7 +11257,7 @@
 		(instances
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0"
-					(reference "#PWR0301")
+					(reference "#PWR0302")
 					(unit 1)
 				)
 			)
@@ -11267,7 +11366,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "68808846-7604-4b79-939c-f39d318a48ea")
-		(property "Reference" "#PWR0313"
+		(property "Reference" "#PWR0315"
 			(at 172.72 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -11327,7 +11426,7 @@
 		(instances
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0"
-					(reference "#PWR0313")
+					(reference "#PWR0315")
 					(unit 1)
 				)
 			)
@@ -11437,7 +11536,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6db9521c-d0d4-43d2-970c-1832d3ce2d02")
-		(property "Reference" "C302"
+		(property "Reference" "C303"
 			(at 159.639 15.24 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11509,7 +11608,7 @@
 		(instances
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0"
-					(reference "C302")
+					(reference "C303")
 					(unit 1)
 				)
 			)
@@ -11526,7 +11625,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6ea0d339-f720-456d-9448-20e97c4161ce")
-		(property "Reference" "C307"
+		(property "Reference" "C308"
 			(at 201.676 100.838 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11590,7 +11689,7 @@
 		(instances
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0"
-					(reference "C307")
+					(reference "C308")
 					(unit 1)
 				)
 			)
@@ -11608,7 +11707,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "715450b1-4ebe-4211-94b0-275510523852")
-		(property "Reference" "#PWR0321"
+		(property "Reference" "#PWR0323"
 			(at 208.28 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -11668,7 +11767,7 @@
 		(instances
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0"
-					(reference "#PWR0321")
+					(reference "#PWR0323")
 					(unit 1)
 				)
 			)
@@ -11686,7 +11785,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7504eae5-771c-4720-9352-db502a94de6e")
-		(property "Reference" "#PWR0306"
+		(property "Reference" "#PWR0308"
 			(at 95.25 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -11746,7 +11845,7 @@
 		(instances
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0"
-					(reference "#PWR0306")
+					(reference "#PWR0308")
 					(unit 1)
 				)
 			)
@@ -11764,7 +11863,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "76ed5f03-ed61-4516-8f3a-50688c1bd72c")
-		(property "Reference" "#PWR0308"
+		(property "Reference" "#PWR0310"
 			(at 99.06 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -11824,7 +11923,7 @@
 		(instances
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0"
-					(reference "#PWR0308")
+					(reference "#PWR0310")
 					(unit 1)
 				)
 			)
@@ -11842,7 +11941,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7720baff-bc86-43d6-b413-34a04b7237d8")
-		(property "Reference" "#PWR0305"
+		(property "Reference" "#PWR0307"
 			(at 99.06 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -11903,7 +12002,7 @@
 		(instances
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0"
-					(reference "#PWR0305")
+					(reference "#PWR0307")
 					(unit 1)
 				)
 			)
@@ -11921,7 +12020,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7fbaa04c-e543-4492-b008-46eb7bc05e73")
-		(property "Reference" "U401"
+		(property "Reference" "U301"
 			(at 165.608 37.338 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12063,7 +12162,7 @@
 		(instances
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0"
-					(reference "U401")
+					(reference "U301")
 					(unit 1)
 				)
 			)
@@ -12187,7 +12286,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "929e3803-35c8-4813-941a-030e50266a44")
-		(property "Reference" "#PWR0324"
+		(property "Reference" "#PWR0326"
 			(at 231.14 127 0)
 			(hide yes)
 			(show_name no)
@@ -12247,7 +12346,7 @@
 		(instances
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0"
-					(reference "#PWR0324")
+					(reference "#PWR0326")
 					(unit 1)
 				)
 			)
@@ -12771,7 +12870,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a3cbc02a-4bb7-47cc-a3a1-70f3e781c602")
-		(property "Reference" "#PWR0326"
+		(property "Reference" "#PWR0328"
 			(at 256.54 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -12831,7 +12930,7 @@
 		(instances
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0"
-					(reference "#PWR0326")
+					(reference "#PWR0328")
 					(unit 1)
 				)
 			)
@@ -12849,7 +12948,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a6c153b8-d239-4361-b890-88d355e3bdf4")
-		(property "Reference" "C303"
+		(property "Reference" "C304"
 			(at 176.53 15.24 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12911,7 +13010,7 @@
 		(instances
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0"
-					(reference "C303")
+					(reference "C304")
 					(unit 1)
 				)
 			)
@@ -12929,7 +13028,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b3a61f5b-1973-47e0-9603-68268c8a93bd")
-		(property "Reference" "#PWR0309"
+		(property "Reference" "#PWR0311"
 			(at 114.3 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -12989,7 +13088,7 @@
 		(instances
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0"
-					(reference "#PWR0309")
+					(reference "#PWR0311")
 					(unit 1)
 				)
 			)
@@ -13007,7 +13106,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b3e535ac-c940-48a7-b228-a0628b90c8f0")
-		(property "Reference" "#PWR0314"
+		(property "Reference" "#PWR0316"
 			(at 172.72 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -13067,7 +13166,7 @@
 		(instances
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0"
-					(reference "#PWR0314")
+					(reference "#PWR0316")
 					(unit 1)
 				)
 			)
@@ -13263,7 +13362,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c410592e-bfc9-4c26-8660-b49249f21229")
-		(property "Reference" "#PWR0329"
+		(property "Reference" "#PWR0304"
 			(at 80.01 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -13324,7 +13423,7 @@
 		(instances
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0"
-					(reference "#PWR0329")
+					(reference "#PWR0304")
 					(unit 1)
 				)
 			)
@@ -13342,7 +13441,7 @@
 		(dnp no)
 		(uuid "c49dbd54-997a-4387-b5a4-7a806151988c")
 		(property "Reference" "U300"
-			(at 45.466 25.146 0)
+			(at 56.896 42.164 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13353,7 +13452,7 @@
 			)
 		)
 		(property "Value" "XR88C681"
-			(at 45.466 27.94 0)
+			(at 56.642 44.704 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13546,7 +13645,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ca9063cd-801c-4f61-ade1-2a01d99c3d29")
-		(property "Reference" "#PWR0325"
+		(property "Reference" "#PWR0327"
 			(at 231.14 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -13606,7 +13705,7 @@
 		(instances
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0"
-					(reference "#PWR0325")
+					(reference "#PWR0327")
 					(unit 1)
 				)
 			)
@@ -13614,7 +13713,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 194.31 31.75 90)
+		(at 177.8 92.71 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13622,10 +13721,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "cfea9411-bcb2-4a76-b103-04b412f41a49")
-		(property "Reference" "C305"
-			(at 194.31 24.13 90)
+		(property "Reference" "C306"
+			(at 181.61 94.996 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13635,7 +13733,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 194.31 26.67 90)
+			(at 182.118 96.774 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13645,7 +13743,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm"
-			(at 198.12 30.7848 0)
+			(at 181.61 91.7448 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13656,7 +13754,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 194.31 31.75 0)
+			(at 177.8 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13667,7 +13765,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 194.31 31.75 0)
+			(at 177.8 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13686,7 +13784,7 @@
 		(instances
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0"
-					(reference "C305")
+					(reference "C306")
 					(unit 1)
 				)
 			)
@@ -13694,7 +13792,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 198.12 31.75 90)
+		(at 181.61 92.71 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13704,8 +13802,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d31f36ba-bcfd-4405-987e-c67f79acfa26")
-		(property "Reference" "#PWR0317"
-			(at 204.47 31.75 0)
+		(property "Reference" "#PWR0319"
+			(at 187.96 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13716,7 +13814,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 201.93 31.7499 90)
+			(at 185.42 92.7099 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13727,7 +13825,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 198.12 31.75 0)
+			(at 181.61 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13738,7 +13836,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 198.12 31.75 0)
+			(at 181.61 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13749,7 +13847,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 198.12 31.75 0)
+			(at 181.61 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13765,7 +13863,7 @@
 		(instances
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0"
-					(reference "#PWR0317")
+					(reference "#PWR0319")
 					(unit 1)
 				)
 			)
@@ -13896,7 +13994,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dd80e8ef-32b1-437b-ab84-74e8a1a54e39")
-		(property "Reference" "C301"
+		(property "Reference" "C302"
 			(at 147.32 103.2509 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13960,7 +14058,7 @@
 		(instances
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0"
-					(reference "C301")
+					(reference "C302")
 					(unit 1)
 				)
 			)
@@ -14070,7 +14168,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e21614d5-f140-485d-a11c-2767555a7a88")
-		(property "Reference" "#PWR0322"
+		(property "Reference" "#PWR0324"
 			(at 223.52 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -14130,7 +14228,7 @@
 		(instances
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0"
-					(reference "#PWR0322")
+					(reference "#PWR0324")
 					(unit 1)
 				)
 			)
@@ -14230,7 +14328,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e293f1f8-fe82-4438-a396-c35cd05be131")
-		(property "Reference" "#PWR0315"
+		(property "Reference" "#PWR0317"
 			(at 186.69 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -14291,7 +14389,7 @@
 		(instances
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0"
-					(reference "#PWR0315")
+					(reference "#PWR0317")
 					(unit 1)
 				)
 			)
@@ -14391,7 +14489,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e7994077-8893-4f82-8db1-6ced6bb9ef10")
-		(property "Reference" "#PWR0304"
+		(property "Reference" "#PWR0306"
 			(at 95.25 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -14451,7 +14549,7 @@
 		(instances
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0"
-					(reference "#PWR0304")
+					(reference "#PWR0306")
 					(unit 1)
 				)
 			)
@@ -14469,7 +14567,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e80ae5cc-1b6a-490f-833c-cf2ea32f6367")
-		(property "Reference" "#PWR0307"
+		(property "Reference" "#PWR0309"
 			(at 100.33 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -14530,7 +14628,7 @@
 		(instances
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0"
-					(reference "#PWR0307")
+					(reference "#PWR0309")
 					(unit 1)
 				)
 			)
@@ -14548,7 +14646,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e840d74e-b3ef-49ab-b297-9bc63af9e019")
-		(property "Reference" "C300"
+		(property "Reference" "C301"
 			(at 68.58 19.05 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14610,7 +14708,7 @@
 		(instances
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0"
-					(reference "C300")
+					(reference "C301")
 					(unit 1)
 				)
 			)
@@ -14628,7 +14726,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e8b91e58-17fc-4fe7-9413-993dc897d557")
-		(property "Reference" "#PWR0302"
+		(property "Reference" "#PWR0303"
 			(at 62.23 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -14688,7 +14786,7 @@
 		(instances
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0"
-					(reference "#PWR0302")
+					(reference "#PWR0303")
 					(unit 1)
 				)
 			)
@@ -14888,7 +14986,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f59471d3-963b-4bd9-a720-7fb4d8b612b9")
-		(property "Reference" "#PWR0310"
+		(property "Reference" "#PWR0312"
 			(at 148.59 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -14949,7 +15047,86 @@
 		(instances
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0"
-					(reference "#PWR0310")
+					(reference "#PWR0312")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 55.88 26.67 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fc1ed6e7-c0cc-40d0-a2b6-1ceb70fd3f07")
+		(property "Reference" "C300"
+			(at 51.054 19.05 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100µF/25V"
+			(at 53.848 21.336 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
+			(at 52.07 27.6352 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 55.88 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "bfdec847-be11-45bb-8ad1-78c061851540")
+		)
+		(pin "1"
+			(uuid "f7342a88-bc3a-40bd-9b27-6b20444ae348")
+		)
+		(instances
+			(project "Z80_Mainboard"
+				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0"
+					(reference "C300")
 					(unit 1)
 				)
 			)

@@ -2248,6 +2248,183 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:C_Polarized"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C_Polarized"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Polarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "CP_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_Polarized_0_1"
+				(rectangle
+					(start -2.286 0.508)
+					(end 2.286 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 2.286) (xy -0.762 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 2.794) (xy -1.27 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 2.286 -0.508)
+					(end -2.286 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "C_Polarized_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Memory_EPROM:27C256"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -3816,6 +3993,16 @@
 			)
 		)
 		(uuid "24cd4e06-fe69-4fd5-bba6-bfb64f8d81fc")
+	)
+	(text "CPU"
+		(exclude_from_sim no)
+		(at 225.552 150.368 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "32bcb50a-a9e0-49cf-ad19-87328ace5f1b")
 	)
 	(text "from CPLD"
 		(exclude_from_sim no)
@@ -5510,6 +5697,16 @@
 	)
 	(wire
 		(pts
+			(xy 219.71 142.24) (xy 219.71 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37fd8562-ff72-4450-9b76-3cf3e23fde9c")
+	)
+	(wire
+		(pts
 			(xy 78.74 106.68) (xy 82.55 106.68)
 		)
 		(stroke
@@ -5720,6 +5917,16 @@
 	)
 	(wire
 		(pts
+			(xy 219.71 152.4) (xy 219.71 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52065241-13f6-40f4-ab86-4ec772cc4a12")
+	)
+	(wire
+		(pts
 			(xy 143.51 76.2) (xy 153.67 76.2)
 		)
 		(stroke
@@ -5757,16 +5964,6 @@
 			(type default)
 		)
 		(uuid "549e8779-3a97-4d07-a68e-8f703da87f88")
-	)
-	(wire
-		(pts
-			(xy 215.9 152.4) (xy 215.9 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "56b3b955-ad77-4ac9-bd29-240ed020a7bb")
 	)
 	(wire
 		(pts
@@ -5837,16 +6034,6 @@
 			(type default)
 		)
 		(uuid "5f514fc7-8bbd-4083-8083-63cb5cf30d04")
-	)
-	(wire
-		(pts
-			(xy 203.2 152.4) (xy 215.9 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5f5810a6-4f1c-4eaa-a5a8-015130867e5d")
 	)
 	(wire
 		(pts
@@ -6520,6 +6707,16 @@
 	)
 	(wire
 		(pts
+			(xy 203.2 142.24) (xy 219.71 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb41fa2a-3b42-4445-a9e5-ffe3388b7eb0")
+	)
+	(wire
+		(pts
 			(xy 57.15 76.2) (xy 66.04 76.2)
 		)
 		(stroke
@@ -6557,6 +6754,16 @@
 			(type default)
 		)
 		(uuid "d21aaf4b-27c8-47b6-82ef-49b28f220635")
+	)
+	(wire
+		(pts
+			(xy 203.2 152.4) (xy 219.71 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3776a2d-ea33-43c3-a74e-54a4b03a4f58")
 	)
 	(wire
 		(pts
@@ -6800,16 +7007,6 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 142.24) (xy 215.9 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e7a2d63b-17b6-44bf-8cf1-d3b73e7e7c74")
-	)
-	(wire
-		(pts
 			(xy 78.74 83.82) (xy 87.63 83.82)
 		)
 		(stroke
@@ -6877,16 +7074,6 @@
 			(type default)
 		)
 		(uuid "ef700d81-ede0-417e-a047-fcc361f51286")
-	)
-	(wire
-		(pts
-			(xy 215.9 142.24) (xy 215.9 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "efa34abd-d285-4ff4-b6d0-86e27cf6cc58")
 	)
 	(bus
 		(pts
@@ -10921,6 +11108,98 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 219.71 147.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "80fe3068-d1eb-4f74-9e32-9d42e7f77e1d")
+		(property "Reference" "C204"
+			(at 223.52 145.1609 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100µF/25V"
+			(at 223.52 147.7009 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
+			(at 220.6752 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 219.71 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 219.71 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
+			(at 219.71 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "83e7bf1c-8f0b-4db2-b652-585b1c83b6ff")
+		)
+		(pin "1"
+			(uuid "7c02789c-2910-4f8c-a18d-2c17ca683ebe")
+		)
+		(instances
+			(project "Z80_Mainboard"
+				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/7c651d40-93f1-4091-a48d-cc5418babb3f"
+					(reference "C204")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 208.28 71.12 270)
 		(unit 1)
@@ -11565,88 +11844,6 @@
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/7c651d40-93f1-4091-a48d-cc5418babb3f"
 					(reference "U201")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 215.9 147.32 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ece57fd4-3596-46e9-82aa-62569cd9a079")
-		(property "Reference" "C203"
-			(at 219.71 146.0499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 219.71 148.5899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm"
-			(at 216.8652 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 215.9 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 215.9 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c68862f9-2b8b-4cfe-93f6-51058bc53fab")
-		)
-		(pin "2"
-			(uuid "15eb60bd-0749-416c-bdb7-9531a91deb78")
-		)
-		(instances
-			(project "Z80_Mainboard"
-				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/7c651d40-93f1-4091-a48d-cc5418babb3f"
-					(reference "C203")
 					(unit 1)
 				)
 			)
