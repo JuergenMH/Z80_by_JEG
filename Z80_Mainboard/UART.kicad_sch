@@ -10117,16 +10117,6 @@
 				)
 			)
 		)
-		(property "Distributor" ""
-			(at 247.65 143.51 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "3"
 			(uuid "bc91e7ad-3be6-4e2c-998a-4498f979fe93")
 		)
@@ -10988,16 +10978,6 @@
 				)
 			)
 		)
-		(property "Distributor" ""
-			(at 104.14 140.97 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "3"
 			(uuid "4a123bec-6e5e-478c-ac20-7b4b669f59e2")
 		)
@@ -11581,16 +11561,6 @@
 		(property "Description" "Polarized capacitor"
 			(at 158.75 22.86 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Distributor" ""
-			(at 158.75 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13325,16 +13295,6 @@
 				)
 			)
 		)
-		(property "Distributor" ""
-			(at 198.12 64.77 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "e9d69e31-c205-4fc0-8f7f-f0f4b7236040")
 		)
@@ -13487,16 +13447,6 @@
 		(property "Description" "Dual Universal Asynchronous Receiver/Transmitter (DUART), DIP-40"
 			(at 62.23 72.39 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Distributor" ""
-			(at 62.23 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13925,16 +13875,6 @@
 		(property "Description" "Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 245.11 121.92 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Distributor" ""
-			(at 245.11 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14941,16 +14881,6 @@
 		(property "Description" "Push button switch, generic, two pins"
 			(at 106.68 104.14 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Distributor" ""
-			(at 106.68 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

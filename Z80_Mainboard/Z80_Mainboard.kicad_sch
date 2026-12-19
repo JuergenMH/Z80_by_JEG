@@ -8720,16 +8720,6 @@
 				)
 			)
 		)
-		(property "Distributor" ""
-			(at 25.4 177.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(instances
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458"

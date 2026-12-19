@@ -4920,9 +4920,9 @@
 		)
 		(uuid "14a2dc92-8816-4566-8121-e2f26c592b2c")
 	)
-	(text "450Hz"
+	(text "900Hz"
 		(exclude_from_sim no)
-		(at 66.294 110.998 0)
+		(at 66.548 112.268 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5040,6 +5040,16 @@
 		)
 		(uuid "cbba76d3-3930-4d91-8454-3aff47710738")
 	)
+	(text "3,6864 MHz"
+		(exclude_from_sim no)
+		(at 69.342 51.308 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "d89bd61e-4371-476b-b1df-5608808bd33e")
+	)
 	(text "Main Clock Generator"
 		(exclude_from_sim no)
 		(at 35.306 184.404 0)
@@ -5111,7 +5121,7 @@
 		(uuid "15cbe5e3-e6c8-4e9a-9e66-7aa0fe5f8f83")
 	)
 	(junction
-		(at 45.72 73.66)
+		(at 45.72 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "196d9bcc-6362-4d31-9c97-7ce9083149c3")
@@ -5127,6 +5137,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "29fadb8f-74a7-463f-985f-f113edeae1f0")
+	)
+	(junction
+		(at 59.69 48.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "545f731b-df6f-4e20-b459-5df5447b4dff")
 	)
 	(junction
 		(at 38.1 133.35)
@@ -5285,12 +5301,6 @@
 		(uuid "d514ce81-8d12-4c0a-b837-677a8e5be037")
 	)
 	(junction
-		(at 34.29 50.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "db48ac60-02ad-4acc-87e1-aa4085cf0ca8")
-	)
-	(junction
 		(at 261.62 142.24)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5309,15 +5319,15 @@
 		(uuid "e65b155d-d537-47f2-a7a3-ca48e08842b1")
 	)
 	(no_connect
-		(at 58.42 105.41)
+		(at 58.42 111.76)
 		(uuid "1af5c8a7-608c-45c1-8ffb-87cee21f5512")
 	)
 	(no_connect
-		(at 33.02 82.55)
+		(at 33.02 88.9)
 		(uuid "1d519cf3-3c8e-41ba-a296-37d0dbfe46be")
 	)
 	(no_connect
-		(at 58.42 90.17)
+		(at 58.42 96.52)
 		(uuid "202b8f91-1a41-4d71-b838-bcde6f14338e")
 	)
 	(no_connect
@@ -5325,7 +5335,7 @@
 		(uuid "2bcfef73-528e-4ac1-a517-a8e2c46bdd09")
 	)
 	(no_connect
-		(at 58.42 92.71)
+		(at 58.42 99.06)
 		(uuid "3870f1e6-3145-4966-ae2d-913190d0f964")
 	)
 	(no_connect
@@ -5337,15 +5347,15 @@
 		(uuid "498aa9ab-2935-419f-ac5d-87bc7ce55858")
 	)
 	(no_connect
-		(at 33.02 85.09)
+		(at 33.02 91.44)
 		(uuid "6f02da89-32c0-4762-8652-8040c5d1ba56")
 	)
 	(no_connect
-		(at 58.42 95.25)
+		(at 58.42 101.6)
 		(uuid "7b4e014f-34e8-48c1-b248-af2b0a3cc697")
 	)
 	(no_connect
-		(at 58.42 85.09)
+		(at 58.42 91.44)
 		(uuid "7cdca3a3-34d6-4187-9034-be173632aec5")
 	)
 	(no_connect
@@ -5353,7 +5363,7 @@
 		(uuid "7ddafb5d-e453-4260-8985-b9d77b44331e")
 	)
 	(no_connect
-		(at 58.42 97.79)
+		(at 58.42 104.14)
 		(uuid "8d30baf0-40ce-45a8-aa84-18cbb7c84dc3")
 	)
 	(no_connect
@@ -5373,11 +5383,11 @@
 		(uuid "d057957e-981c-49da-bf97-088241b17b7e")
 	)
 	(no_connect
-		(at 58.42 82.55)
+		(at 58.42 88.9)
 		(uuid "d325fb09-1ed0-405a-aead-5461b6cc9b85")
 	)
 	(no_connect
-		(at 58.42 87.63)
+		(at 58.42 93.98)
 		(uuid "e3bd2ee4-b879-4ead-82e6-114edd3244bd")
 	)
 	(no_connect
@@ -5385,7 +5395,7 @@
 		(uuid "f76cc502-3289-45e0-a5c2-1c943fe31cc8")
 	)
 	(no_connect
-		(at 58.42 102.87)
+		(at 58.42 114.3)
 		(uuid "fb661488-4386-48ce-a2fd-392028a13076")
 	)
 	(wire
@@ -5470,6 +5480,16 @@
 	)
 	(wire
 		(pts
+			(xy 25.4 69.85) (xy 59.69 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "143845fd-05bb-4103-830f-b8836201c170")
+	)
+	(wire
+		(pts
 			(xy 203.2 95.25) (xy 203.2 96.52)
 		)
 		(stroke
@@ -5500,16 +5520,6 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 107.95) (xy 63.5 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1da9be6f-ab36-4369-9405-4365e3e606e0")
-	)
-	(wire
-		(pts
 			(xy 236.22 81.28) (xy 247.65 81.28)
 		)
 		(stroke
@@ -5527,6 +5537,16 @@
 			(type default)
 		)
 		(uuid "1f14f5b9-ad53-44b0-914f-6b12912309b6")
+	)
+	(wire
+		(pts
+			(xy 59.69 48.26) (xy 63.5 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f9a4d59-95be-4676-8e50-3d9b977e253e")
 	)
 	(wire
 		(pts
@@ -5597,6 +5617,16 @@
 			(type default)
 		)
 		(uuid "26a5b0cf-2136-4f15-a56e-458f96f6cefa")
+	)
+	(wire
+		(pts
+			(xy 25.4 69.85) (xy 25.4 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "276cd4f4-8324-40ed-bfc1-0eacfea31f04")
 	)
 	(wire
 		(pts
@@ -5750,7 +5780,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 73.66) (xy 53.34 73.66)
+			(xy 45.72 80.01) (xy 53.34 80.01)
 		)
 		(stroke
 			(width 0)
@@ -5890,6 +5920,16 @@
 	)
 	(wire
 		(pts
+			(xy 59.69 69.85) (xy 59.69 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c894706-e816-44fa-977e-d119ffe33974")
+	)
+	(wire
+		(pts
 			(xy 236.22 48.26) (xy 247.65 48.26)
 		)
 		(stroke
@@ -5940,17 +5980,7 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 50.8) (xy 34.29 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5509127a-8364-4856-a370-6a7a8543b1bb")
-	)
-	(wire
-		(pts
-			(xy 60.96 73.66) (xy 63.5 73.66)
+			(xy 60.96 80.01) (xy 63.5 80.01)
 		)
 		(stroke
 			(width 0)
@@ -6280,17 +6310,7 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 57.15) (xy 25.4 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "81920a47-d0db-4e4a-b78f-45662d6ccd8e")
-	)
-	(wire
-		(pts
-			(xy 26.67 92.71) (xy 33.02 92.71)
+			(xy 26.67 99.06) (xy 33.02 99.06)
 		)
 		(stroke
 			(width 0)
@@ -6410,7 +6430,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 73.66) (xy 45.72 74.93)
+			(xy 45.72 80.01) (xy 45.72 81.28)
 		)
 		(stroke
 			(width 0)
@@ -6520,7 +6540,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 72.39) (xy 45.72 73.66)
+			(xy 45.72 78.74) (xy 45.72 80.01)
 		)
 		(stroke
 			(width 0)
@@ -6657,16 +6677,6 @@
 			(type default)
 		)
 		(uuid "a5a2d9c7-5285-4a2d-9a2d-9466df56ca47")
-	)
-	(wire
-		(pts
-			(xy 34.29 57.15) (xy 25.4 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a65a6fe0-fc71-482b-a4c1-085fbabbcae9")
 	)
 	(wire
 		(pts
@@ -6990,13 +7000,23 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 118.11) (xy 45.72 115.57)
+			(xy 45.72 124.46) (xy 45.72 121.92)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "d5a774bd-b4fa-4eb4-b04f-82eb4eb02bba")
+	)
+	(wire
+		(pts
+			(xy 58.42 109.22) (xy 63.5 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7858b11-eade-4385-bd82-03d0f4cea893")
 	)
 	(wire
 		(pts
@@ -7100,7 +7120,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 48.26) (xy 63.5 48.26)
+			(xy 53.34 48.26) (xy 59.69 48.26)
 		)
 		(stroke
 			(width 0)
@@ -7190,7 +7210,7 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 87.63) (xy 33.02 87.63)
+			(xy 25.4 93.98) (xy 33.02 93.98)
 		)
 		(stroke
 			(width 0)
@@ -7586,7 +7606,7 @@
 	)
 	(global_label "SUB_CLK"
 		(shape output)
-		(at 63.5 107.95 0)
+		(at 63.5 109.22 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7596,7 +7616,7 @@
 		)
 		(uuid "62498843-29f5-4ab8-89b9-7c9f80384322")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 74.8309 107.95 0)
+			(at 74.8309 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8186,7 +8206,7 @@
 	)
 	(global_label "RESET"
 		(shape input)
-		(at 26.67 92.71 180)
+		(at 26.67 99.06 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8196,7 +8216,7 @@
 		)
 		(uuid "e50034b8-080e-476d-9c81-2dbeab2fc733")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 17.9397 92.71 0)
+			(at 17.9397 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8398,7 +8418,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1N5822"
+		(property "Value" "1N5819"
 			(at 251.206 152.908 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8442,8 +8462,20 @@
 				)
 			)
 		)
-		(property "Distributor" ""
-			(at 248.92 148.59 0)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 248.92 148.59 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "1N 5819"
+			(at 248.92 148.59 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9017,16 +9049,6 @@
 				)
 			)
 		)
-		(property "Distributor" ""
-			(at 114.3 63.5 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "cb421709-1b34-497a-b9ec-90b1c2ac82d3")
 		)
@@ -9186,7 +9208,18 @@
 				)
 			)
 		)
-		(property "Distributor" "Reichelt FM-A 100 25"
+		(property "Distr. #1 Name" "Reichelt"
+			(at 194.31 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "FM-A 100 25"
 			(at 194.31 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -9552,7 +9585,18 @@
 				)
 			)
 		)
-		(property "Distributor" "Reichelt LM2575T-5G"
+		(property "Distr. #1 Name" "Reichelt"
+			(at 233.68 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "LM2575T-5G"
 			(at 233.68 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -10232,7 +10276,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 63.5 73.66 90)
+		(at 63.5 80.01 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10243,7 +10287,7 @@
 		(fields_autoplaced yes)
 		(uuid "53f99696-56cb-4270-bdf0-eb25f630eddf")
 		(property "Reference" "#PWR0109"
-			(at 69.85 73.66 0)
+			(at 69.85 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10254,7 +10298,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 67.31 73.6599 90)
+			(at 67.31 80.0099 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10265,7 +10309,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 63.5 73.66 0)
+			(at 63.5 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10276,7 +10320,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 73.66 0)
+			(at 63.5 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10287,7 +10331,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 63.5 73.66 0)
+			(at 63.5 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10708,7 +10752,7 @@
 	)
 	(symbol
 		(lib_id "74xx:74HC4060")
-		(at 45.72 95.25 0)
+		(at 45.72 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10719,7 +10763,7 @@
 		(fields_autoplaced yes)
 		(uuid "6b13c587-1755-4472-a8f5-d63db630877d")
 		(property "Reference" "U102"
-			(at 47.8633 74.93 0)
+			(at 47.8633 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10730,7 +10774,7 @@
 			)
 		)
 		(property "Value" "74HC4060"
-			(at 47.8633 77.47 0)
+			(at 47.8633 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10741,7 +10785,7 @@
 			)
 		)
 		(property "Footprint" "Package_DIP:DIP-16_W7.62mm"
-			(at 45.72 95.25 0)
+			(at 45.72 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10752,7 +10796,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.st.com/resource/en/datasheet/m74hc4060.pdf"
-			(at 45.72 95.25 0)
+			(at 45.72 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10763,7 +10807,7 @@
 			)
 		)
 		(property "Description" "Binary counter (14-stages) and oscillator"
-			(at 45.72 95.25 0)
+			(at 45.72 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11289,7 +11333,18 @@
 				)
 			)
 		)
-		(property "Distributor" "Reichelt FM-A 33U 25B"
+		(property "Distr. #1 Name" "Reichelt"
+			(at 261.62 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "FM-A 33U 25B"
 			(at 261.62 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -12030,16 +12085,6 @@
 				)
 			)
 		)
-		(property "Distributor" ""
-			(at 232.41 133.35 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(instances
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/fa1ab487-706b-49d4-94b7-87df03cd958f"
@@ -12113,8 +12158,20 @@
 				)
 			)
 		)
-		(property "Distributor" ""
+		(property "Distr. #1 Name" "Reichelt"
 			(at 124.46 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "HEBW 21"
+			(at 124.46 167.64 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12282,7 +12339,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 57.15 73.66 90)
+		(at 57.15 80.01 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12290,10 +12347,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "a07e5a7f-b88c-4f95-b71e-698e93d379e7")
 		(property "Reference" "C102"
-			(at 57.15 66.04 90)
+			(at 60.96 75.438 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12303,7 +12359,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 57.15 68.58 90)
+			(at 61.468 77.724 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12313,7 +12369,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm"
-			(at 60.96 72.6948 0)
+			(at 60.96 79.0448 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12324,7 +12380,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 57.15 73.66 0)
+			(at 57.15 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12335,7 +12391,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 57.15 73.66 0)
+			(at 57.15 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12620,7 +12676,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1N5822"
+		(property "Value" "1N5819"
 			(at 185.166 152.908 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12664,8 +12720,20 @@
 				)
 			)
 		)
-		(property "Distributor" ""
-			(at 182.88 148.59 0)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 182.88 148.59 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "1N 5819"
+			(at 182.88 148.59 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12699,7 +12767,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "ca7e5c76-3dea-413f-8c87-6b07e08f2337")
 		(property "Reference" "#PWR0103"
 			(at 38.1 135.89 0)
@@ -12713,7 +12780,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 38.1 127 0)
+			(at 41.148 130.302 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12851,7 +12918,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 45.72 72.39 0)
+		(at 45.72 78.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12859,10 +12926,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "d50937ee-8dec-41c8-960f-5d7e4f295457")
 		(property "Reference" "#PWR0106"
-			(at 45.72 76.2 0)
+			(at 45.72 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12873,7 +12939,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 45.72 67.31 0)
+			(at 42.926 76.708 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12883,7 +12949,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 45.72 72.39 0)
+			(at 45.72 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12894,7 +12960,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 45.72 72.39 0)
+			(at 45.72 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12905,7 +12971,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 45.72 72.39 0)
+			(at 45.72 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13073,8 +13139,19 @@
 				)
 			)
 		)
-		(property "Distributor" "Reichelt L-09HVP 330µ"
-			(at 253.492 171.45 90)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 255.27 142.24 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "L-09HVP 330µ"
+			(at 255.27 142.24 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13579,7 +13656,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 45.72 118.11 0)
+		(at 45.72 124.46 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13587,10 +13664,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "f1a4f4a4-c459-4224-8eaf-542405bde2fb")
 		(property "Reference" "#PWR0107"
-			(at 45.72 124.46 0)
+			(at 45.72 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13601,7 +13677,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 45.72 123.19 0)
+			(at 49.53 125.984 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13611,7 +13687,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 45.72 118.11 0)
+			(at 45.72 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13622,7 +13698,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 45.72 118.11 0)
+			(at 45.72 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13633,7 +13709,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 45.72 118.11 0)
+			(at 45.72 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13665,7 +13741,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "f306b9f9-ad9b-4fa7-a9cb-35ea3382656a")
 		(property "Reference" "#PWR0105"
 			(at 45.72 55.88 0)
@@ -13679,7 +13754,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 45.72 64.77 0)
+			(at 48.768 61.468 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

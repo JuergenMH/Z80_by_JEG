@@ -3587,16 +3587,6 @@
 				)
 			)
 		)
-		(property "Distributor" ""
-			(at 144.78 78.74 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "8"
 			(uuid "364a5a17-f17f-4909-89b6-78c23a566eb7")
 		)
@@ -4016,16 +4006,6 @@
 				)
 			)
 		)
-		(property "Distributor" ""
-			(at 93.98 83.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "15"
 			(uuid "dba753c7-cdcf-48fb-ad65-428cdf1109be")
 		)
@@ -4296,16 +4276,6 @@
 				)
 			)
 		)
-		(property "Distributor" ""
-			(at 87.63 40.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "2"
 			(uuid "0200a4b3-8c07-4d41-bb7d-b0c101e2fbba")
 		)
@@ -4533,16 +4503,6 @@
 		(property "Description" "Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 144.78 55.88 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Distributor" ""
-			(at 144.78 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4803,16 +4763,6 @@
 		(property "Description" "Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 144.78 101.6 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Distributor" ""
-			(at 144.78 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

@@ -147,12 +147,12 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.0,
-        "min_connection": 0.0,
+        "min_clearance": 0.15,
+        "min_connection": 0.15,
         "min_copper_edge_clearance": 0.5,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.25,
-        "min_hole_to_hole": 0.25,
+        "min_hole_to_hole": 0.3,
         "min_microvia_diameter": 0.2,
         "min_microvia_drill": 0.1,
         "min_resolved_spokes": 2,
@@ -160,7 +160,7 @@
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
         "min_through_hole_diameter": 0.3,
-        "min_track_width": 0.0,
+        "min_track_width": 0.15,
         "min_via_annular_width": 0.1,
         "min_via_diameter": 0.5,
         "solder_mask_to_copper_clearance": 0.0,
@@ -535,17 +535,47 @@
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
         "line_style": 0,
-        "microvia_diameter": 0.3,
+        "microvia_diameter": 0.2,
         "microvia_drill": 0.1,
         "name": "Default",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.4,
+        "track_width": 0.2,
         "tuning_profile": "",
-        "via_diameter": 1.0,
-        "via_drill": 0.6,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "clearance": 0.3,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "microvia_diameter": 0.5,
+        "microvia_drill": 0.2,
+        "name": "PWR_High",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 1.5,
+        "tuning_profile": "",
+        "via_diameter": 0.9,
+        "via_drill": 0.5
+      },
+      {
+        "clearance": 0.25,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "microvia_diameter": 0.4,
+        "microvia_drill": 0.2,
+        "name": "PWR_Rail",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.8,
+        "tuning_profile": "",
+        "via_diameter": 0.8,
+        "via_drill": 0.4
       },
       {
         "bus_width": 12,
@@ -557,7 +587,7 @@
         "microvia_drill": 0.1,
         "name": "Power_Big",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
+        "priority": 2,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 1.2,
         "tuning_profile": "",
@@ -575,7 +605,7 @@
         "microvia_drill": 0.1,
         "name": "Power_Normal",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 1,
+        "priority": 3,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.8,
         "tuning_profile": "",
@@ -593,7 +623,7 @@
         "microvia_drill": 0.1,
         "name": "Power_Small",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 2,
+        "priority": 4,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.6,
         "tuning_profile": "",
@@ -611,7 +641,7 @@
         "microvia_drill": 0.1,
         "name": "Signal_Normal",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 3,
+        "priority": 5,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.4,
         "tuning_profile": "",
@@ -629,7 +659,7 @@
         "microvia_drill": 0.1,
         "name": "Signal_Small",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 4,
+        "priority": 6,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.3,
         "tuning_profile": "",
@@ -643,7 +673,48 @@
     },
     "net_colors": {},
     "netclass_assignments": {},
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "PWR_High",
+        "pattern": "Net-(*-SW)"
+      },
+      {
+        "netclass": "PWR_High",
+        "pattern": "+*12V*"
+      },
+      {
+        "netclass": "PWR_High",
+        "pattern": "+*24V*"
+      },
+      {
+        "netclass": "PWR_High",
+        "pattern": "VBUS*"
+      },
+      {
+        "netclass": "PWR_Rail",
+        "pattern": "+*5V*"
+      },
+      {
+        "netclass": "PWR_Rail",
+        "pattern": "+*3V3*"
+      },
+      {
+        "netclass": "PWR_Rail",
+        "pattern": "VCC*"
+      },
+      {
+        "netclass": "PWR_Rail",
+        "pattern": "VDD*"
+      },
+      {
+        "netclass": "PWR_Rail",
+        "pattern": "GND*"
+      },
+      {
+        "netclass": "PWR_Rail",
+        "pattern": "AGND*"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
@@ -715,14 +786,110 @@
           "label": "DNP",
           "name": "${DNP}",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "DATASHEET_URL",
+          "name": "DATASHEET_URL",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Distr. #1 Name",
+          "name": "Distr. #1 Name",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Distr. #1 Order nr",
+          "name": "Distr. #1 Order nr",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Distr. #1 Price €/pice",
+          "name": "Distr. #1 Price €/pice",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Distr. #2 Name",
+          "name": "Distr. #2 Name",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Distr. #2 Order nr",
+          "name": "Distr. #2 Order nr",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Distr. #2 Price €/pice",
+          "name": "Distr. #2 Price €/pice",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MANUFACTURER",
+          "name": "MANUFACTURER",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MPN",
+          "name": "MPN",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Package",
+          "name": "Package",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "SOURCE_URL",
+          "name": "SOURCE_URL",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Library",
+          "name": "Sim.Library",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Pins",
+          "name": "Sim.Pins",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "VENDOR",
+          "name": "VENDOR",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Beschreibung",
+          "name": "Description",
+          "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": false,
-      "name": "Grouped By Value",
+      "name": "",
       "sort_asc": true,
-      "sort_field": "Referenz"
+      "sort_field": "MANUFACTURER"
     },
     "bus_aliases": {},
     "connection_grid_size": 50.0,
@@ -731,7 +898,38 @@
       "dashed_lines_gap_length_ratio": 3.0,
       "default_line_thickness": 6.0,
       "default_text_size": 50.0,
-      "field_names": [],
+      "field_names": [
+        {
+          "name": "Distr. #1 Name",
+          "url": false,
+          "visible": false
+        },
+        {
+          "name": "Distr. #1 Order nr",
+          "url": false,
+          "visible": false
+        },
+        {
+          "name": "Distr. #1 Price €/pice",
+          "url": false,
+          "visible": false
+        },
+        {
+          "name": "Distr. #2 Name",
+          "url": false,
+          "visible": false
+        },
+        {
+          "name": "Distr. #2 Order nr",
+          "url": false,
+          "visible": false
+        },
+        {
+          "name": "Distr. #2 Price €/pice",
+          "url": false,
+          "visible": false
+        }
+      ],
       "hop_over_size_choice": 0,
       "intersheets_ref_own_page": false,
       "intersheets_ref_prefix": "",
