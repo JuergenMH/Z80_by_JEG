@@ -5086,6 +5086,28 @@
 		)
 		(uuid "f674e562-dd72-4656-a721-da3c730db6f9")
 	)
+	(text_box "Für 1,5-2A:\nU105 = LM2776-5\nL100 = 100µF"
+		(exclude_from_sim no)
+		(at 121.92 121.92 0)
+		(size 32.385 12.6999)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.4)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "a5631e06-57a7-4ac1-af3a-c59bb305e2a7")
+	)
 	(junction
 		(at 143.51 33.02)
 		(diameter 0)
@@ -5467,6 +5489,16 @@
 			(type default)
 		)
 		(uuid "05a64978-1572-41ba-807a-361927d2b136")
+	)
+	(polyline
+		(pts
+			(xy 154.305 134.62) (xy 158.75 139.065)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ecfacda-58d2-4c33-b48d-258ea0c19e57")
 	)
 	(wire
 		(pts
@@ -7318,6 +7350,16 @@
 		)
 		(uuid "fcf54426-e7ce-4084-b327-b5be7939ebe2")
 	)
+	(label "SW"
+		(at 248.92 142.24 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "de36092b-c22c-4f26-a6b6-09199c221940")
+	)
 	(global_label "~{VRAM_CS}"
 		(shape output)
 		(at 247.65 55.88 0)
@@ -8468,7 +8510,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1N5819"
+		(property "Value" "1N5822"
 			(at 251.206 152.908 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8479,7 +8521,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"
+		(property "Footprint" "Diode_THT:D_DO-201AD_P12.70mm_Horizontal"
 			(at 244.475 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -8523,9 +8565,63 @@
 				)
 			)
 		)
-		(property "Distr. #1 Order nr" "1N 5819"
+		(property "Distr. #1 Order nr" "1N 5822"
 			(at 248.92 148.59 90)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Price €/pice" ""
+			(at 248.92 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #2 Name" ""
+			(at 248.92 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #2 Order nr" ""
+			(at 248.92 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #2 Price €/pice" ""
+			(at 248.92 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
+			(at 248.92 148.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
