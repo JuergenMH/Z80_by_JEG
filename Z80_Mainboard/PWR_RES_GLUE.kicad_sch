@@ -19,27 +19,29 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 5.08 16.51 0)
+			(property "Reference" "U102"
+				(at 2.1433 20.32 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
 			(property "Value" "74HC4060"
-				(at 7.62 -16.51 0)
+				(at 2.1433 17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Package_DIP:DIP-16_W7.62mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -98,7 +100,7 @@
 				(pin output line
 					(at 12.7 -7.62 180)
 					(length 5.08)
-					(name "Q12"
+					(name "Q11"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -116,7 +118,7 @@
 				(pin output line
 					(at 12.7 -10.16 180)
 					(length 5.08)
-					(name "Q13"
+					(name "Q12"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -134,7 +136,7 @@
 				(pin output line
 					(at 12.7 -12.7 180)
 					(length 5.08)
-					(name "Q14"
+					(name "Q13"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -152,7 +154,7 @@
 				(pin output line
 					(at 12.7 7.62 180)
 					(length 5.08)
-					(name "Q6"
+					(name "Q5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -170,7 +172,7 @@
 				(pin output line
 					(at 12.7 10.16 180)
 					(length 5.08)
-					(name "Q5"
+					(name "Q4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -188,7 +190,7 @@
 				(pin output line
 					(at 12.7 5.08 180)
 					(length 5.08)
-					(name "Q7"
+					(name "Q6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -206,7 +208,7 @@
 				(pin output line
 					(at 12.7 12.7 180)
 					(length 5.08)
-					(name "Q4"
+					(name "Q3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -314,7 +316,7 @@
 				(pin output line
 					(at 12.7 0 180)
 					(length 5.08)
-					(name "Q9"
+					(name "Q8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -332,7 +334,7 @@
 				(pin output line
 					(at 12.7 2.54 180)
 					(length 5.08)
-					(name "Q8"
+					(name "Q7"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -350,7 +352,7 @@
 				(pin output line
 					(at 12.7 -2.54 180)
 					(length 5.08)
-					(name "Q10"
+					(name "Q9"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4922,7 +4924,7 @@
 	)
 	(text "900Hz"
 		(exclude_from_sim no)
-		(at 66.548 112.268 0)
+		(at 66.548 114.808 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5083,6 +5085,12 @@
 			)
 		)
 		(uuid "f674e562-dd72-4656-a721-da3c730db6f9")
+	)
+	(junction
+		(at 143.51 33.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "02ac6daa-48c4-457c-b091-8a4f48c20562")
 	)
 	(junction
 		(at 261.62 137.16)
@@ -5319,10 +5327,6 @@
 		(uuid "e65b155d-d537-47f2-a7a3-ca48e08842b1")
 	)
 	(no_connect
-		(at 58.42 111.76)
-		(uuid "1af5c8a7-608c-45c1-8ffb-87cee21f5512")
-	)
-	(no_connect
 		(at 33.02 88.9)
 		(uuid "1d519cf3-3c8e-41ba-a296-37d0dbfe46be")
 	)
@@ -5367,10 +5371,6 @@
 		(uuid "8d30baf0-40ce-45a8-aa84-18cbb7c84dc3")
 	)
 	(no_connect
-		(at 130.81 35.56)
-		(uuid "bd1ddde7-1c37-43ee-8e02-027cf7e4e4e3")
-	)
-	(no_connect
 		(at 69.85 144.78)
 		(uuid "c61e3d19-bab9-42d1-9ec1-001ec872aa02")
 	)
@@ -5379,16 +5379,16 @@
 		(uuid "cd8ad509-300c-48fd-94ce-0ef2ea93f8b2")
 	)
 	(no_connect
-		(at 130.81 33.02)
-		(uuid "d057957e-981c-49da-bf97-088241b17b7e")
-	)
-	(no_connect
 		(at 58.42 88.9)
 		(uuid "d325fb09-1ed0-405a-aead-5461b6cc9b85")
 	)
 	(no_connect
 		(at 58.42 93.98)
 		(uuid "e3bd2ee4-b879-4ead-82e6-114edd3244bd")
+	)
+	(no_connect
+		(at 58.42 109.22)
+		(uuid "e7da8e86-e0bb-477e-8648-85051d2a5356")
 	)
 	(no_connect
 		(at 132.08 167.64)
@@ -5880,6 +5880,16 @@
 	)
 	(wire
 		(pts
+			(xy 143.51 33.02) (xy 143.51 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4345808c-ec1b-4d4f-aa80-51e5296af7e9")
+	)
+	(wire
+		(pts
 			(xy 194.31 154.94) (xy 194.31 146.05)
 		)
 		(stroke
@@ -6310,6 +6320,26 @@
 	)
 	(wire
 		(pts
+			(xy 130.81 33.02) (xy 133.35 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f839d3f-d3ba-4026-8c77-024089d67588")
+	)
+	(wire
+		(pts
+			(xy 140.97 33.02) (xy 143.51 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "813d2569-417b-48f1-9466-3c76890663d8")
+	)
+	(wire
+		(pts
 			(xy 26.67 99.06) (xy 33.02 99.06)
 		)
 		(stroke
@@ -6607,6 +6637,16 @@
 			(type default)
 		)
 		(uuid "9da23c5d-fa1a-4c30-aa28-41ad3d6323a6")
+	)
+	(wire
+		(pts
+			(xy 58.42 111.76) (xy 63.5 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ef88a6a-48d0-4ab6-8b23-7df0023178f0")
 	)
 	(wire
 		(pts
@@ -6930,6 +6970,16 @@
 	)
 	(wire
 		(pts
+			(xy 130.81 35.56) (xy 143.51 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd5e9f05-8356-4dcb-929b-648963e3c9ac")
+	)
+	(wire
+		(pts
 			(xy 50.8 147.32) (xy 50.8 144.78)
 		)
 		(stroke
@@ -7007,16 +7057,6 @@
 			(type default)
 		)
 		(uuid "d5a774bd-b4fa-4eb4-b04f-82eb4eb02bba")
-	)
-	(wire
-		(pts
-			(xy 58.42 109.22) (xy 63.5 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d7858b11-eade-4385-bd82-03d0f4cea893")
 	)
 	(wire
 		(pts
@@ -7267,6 +7307,16 @@
 			(type default)
 		)
 		(uuid "fbcac474-4ebc-4541-b326-fa16cdd75af2")
+	)
+	(wire
+		(pts
+			(xy 143.51 33.02) (xy 144.78 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fcf54426-e7ce-4084-b327-b5be7939ebe2")
 	)
 	(global_label "~{VRAM_CS}"
 		(shape output)
@@ -7606,7 +7656,7 @@
 	)
 	(global_label "SUB_CLK"
 		(shape output)
-		(at 63.5 109.22 0)
+		(at 63.5 111.76 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7616,7 +7666,7 @@
 		)
 		(uuid "62498843-29f5-4ab8-89b9-7c9f80384322")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 74.8309 109.22 0)
+			(at 74.8309 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8985,6 +9035,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 137.16 33.02 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "154e3f00-16cd-4508-ad70-da793035e2c4")
+		(property "Reference" "C112"
+			(at 137.16 25.4 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 137.16 27.94 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm"
+			(at 140.97 32.0548 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 137.16 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d93231ba-de48-461b-94cf-a410172ecfd7")
+		)
+		(pin "2"
+			(uuid "0d6f17cd-255f-4eda-9328-2ab489954292")
+		)
+		(instances
+			(project "Z80_Mainboard"
+				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/fa1ab487-706b-49d4-94b7-87df03cd958f"
+					(reference "C112")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 114.3 63.5 0)
 		(unit 1)
@@ -9317,6 +9447,84 @@
 			(project "Z80_Mainboard"
 				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/fa1ab487-706b-49d4-94b7-87df03cd958f"
 					(reference "#PWR0128")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 144.78 33.02 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "29d7d7da-09d6-40dd-8356-f2a81552dfc2")
+		(property "Reference" "#PWR0122"
+			(at 151.13 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 144.78 30.48 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 144.78 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 144.78 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 144.78 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7c2dec93-f711-4404-a7b0-3d8b39783cb9")
+		)
+		(instances
+			(project "Z80_Mainboard"
+				(path "/e6d8484d-2bb5-441d-9b2b-e37a9f2fa458/fa1ab487-706b-49d4-94b7-87df03cd958f"
+					(reference "#PWR0122")
 					(unit 1)
 				)
 			)
@@ -11039,10 +11247,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "6ffc0bdb-9b98-4941-9066-bbcbcd725981")
 		(property "Reference" "C106"
-			(at 222.25 148.5899 0)
+			(at 208.026 149.098 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11053,7 +11260,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 222.25 151.1299 0)
+			(at 208.026 151.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11344,9 +11551,63 @@
 				)
 			)
 		)
-		(property "Distr. #1 Order nr" "FM-A 33U 25B"
+		(property "Distr. #1 Order nr" "FM-A 330U 25B"
 			(at 261.62 148.59 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Price €/pice" ""
+			(at 261.62 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #2 Name" ""
+			(at 261.62 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #2 Order nr" ""
+			(at 261.62 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #2 Price €/pice" ""
+			(at 261.62 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
+			(at 261.62 148.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
