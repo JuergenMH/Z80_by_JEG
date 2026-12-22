@@ -7067,7 +7067,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 114.3) (xy 203.2 114.3)
+			(xy 203.2 114.3) (xy 205.74 114.3)
 		)
 		(stroke
 			(width 0)
@@ -7547,7 +7547,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 114.3) (xy 194.31 114.3)
+			(xy 193.04 114.3) (xy 195.58 114.3)
 		)
 		(stroke
 			(width 0)
@@ -7597,7 +7597,7 @@
 	)
 	(wire
 		(pts
-			(xy 199.39 121.92) (xy 203.2 121.92)
+			(xy 203.2 121.92) (xy 205.74 121.92)
 		)
 		(stroke
 			(width 0)
@@ -7694,6 +7694,16 @@
 			(type default)
 		)
 		(uuid "60e90a1d-0c4c-47ba-83f5-bab5084d14e7")
+	)
+	(wire
+		(pts
+			(xy 193.04 121.92) (xy 195.58 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "614f98c7-13cf-4006-8cc4-b94df5d243e5")
 	)
 	(wire
 		(pts
@@ -8597,16 +8607,6 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 121.92) (xy 193.04 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fa058747-37a0-4430-87c3-db3ef3abcbb7")
-	)
-	(wire
-		(pts
 			(xy 162.56 76.2) (xy 165.1 76.2)
 		)
 		(stroke
@@ -8655,6 +8655,16 @@
 		)
 		(uuid "0c92589a-6678-4167-9c8f-729f2e7e8840")
 	)
+	(label "C1+"
+		(at 147.32 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "184e28d6-b3a2-4a0a-92d4-d24c2456f47f")
+	)
 	(label "BUSY"
 		(at 118.11 54.61 0)
 		(effects
@@ -8664,6 +8674,16 @@
 			(justify left bottom)
 		)
 		(uuid "1e635a7c-3940-41d0-a08e-ee3390e6cab6")
+	)
+	(label "C2+"
+		(at 193.04 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1eb636dc-9b6e-42a7-8fef-06ffad85552a")
 	)
 	(label "D2"
 		(at 91.44 82.55 0)
@@ -8855,6 +8875,16 @@
 		)
 		(uuid "847d2b4b-6e1c-48fe-b850-711bd2e494a5")
 	)
+	(label "C2-"
+		(at 193.04 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8574fdad-e3cf-4f68-b696-846473e1d53e")
+	)
 	(label "D0"
 		(at 93.98 162.56 180)
 		(effects
@@ -8864,6 +8894,16 @@
 			(justify right bottom)
 		)
 		(uuid "88acfb71-1a39-47fa-bbbf-98da13d37ed5")
+	)
+	(label "C1-"
+		(at 147.32 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "89d59f1f-92f2-4ff4-b507-8db0043880fe")
 	)
 	(label "D-"
 		(at 215.9 41.91 0)
@@ -9055,6 +9095,16 @@
 		)
 		(uuid "e9f5c930-b143-468e-bc8a-7e7e3752e596")
 	)
+	(label "VS+"
+		(at 193.04 114.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "edd1cd28-5055-40ee-bb40-f0d01bd8ed71")
+	)
 	(label "TXDB"
 		(at 147.32 127 180)
 		(effects
@@ -9074,6 +9124,16 @@
 			(justify right bottom)
 		)
 		(uuid "f5621c6c-9654-49dd-bb8a-395b6857fe81")
+	)
+	(label "VS-"
+		(at 193.04 121.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f9348470-710a-426a-addc-e29222459317")
 	)
 	(global_label "CPU_D5"
 		(shape bidirectional)
@@ -9679,7 +9739,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 198.12 114.3 90)
+		(at 199.39 114.3 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9689,7 +9749,7 @@
 		(dnp no)
 		(uuid "04dd2751-8911-4467-bc3e-d3d8252c4c24")
 		(property "Reference" "C309"
-			(at 202.692 109.474 90)
+			(at 203.962 109.474 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9699,7 +9759,7 @@
 			)
 		)
 		(property "Value" "2µ2/25V"
-			(at 204.47 111.252 90)
+			(at 205.74 111.252 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9709,7 +9769,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
-			(at 201.93 113.3348 0)
+			(at 203.2 113.3348 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9720,7 +9780,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 198.12 114.3 0)
+			(at 199.39 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9731,7 +9791,7 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
-			(at 198.12 114.3 0)
+			(at 199.39 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10336,7 +10396,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 195.58 121.92 270)
+		(at 199.39 121.92 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10346,7 +10406,7 @@
 		(dnp no)
 		(uuid "34a99f19-e24b-48c6-81a6-129ce2e3d92d")
 		(property "Reference" "C307"
-			(at 200.406 123.444 90)
+			(at 204.216 123.444 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10356,7 +10416,7 @@
 			)
 		)
 		(property "Value" "2µ2/25V"
-			(at 202.184 125.476 90)
+			(at 205.994 125.476 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10366,7 +10426,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
-			(at 191.77 122.8852 0)
+			(at 195.58 122.8852 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10377,7 +10437,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 195.58 121.92 0)
+			(at 199.39 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10388,7 +10448,7 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
-			(at 195.58 121.92 0)
+			(at 199.39 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10844,7 +10904,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 203.2 114.3 90)
+		(at 205.74 114.3 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10855,7 +10915,7 @@
 		(fields_autoplaced yes)
 		(uuid "5880a58d-5b91-4c99-96ba-3061c0f9978d")
 		(property "Reference" "#PWR0321"
-			(at 209.55 114.3 0)
+			(at 212.09 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10866,7 +10926,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 207.01 114.2999 90)
+			(at 209.55 114.2999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10877,7 +10937,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 203.2 114.3 0)
+			(at 205.74 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10888,7 +10948,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 203.2 114.3 0)
+			(at 205.74 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10899,7 +10959,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 203.2 114.3 0)
+			(at 205.74 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11108,7 +11168,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 203.2 121.92 90)
+		(at 205.74 121.92 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11119,7 +11179,7 @@
 		(fields_autoplaced yes)
 		(uuid "64028e44-ef5e-4971-9ade-6ba070ecae78")
 		(property "Reference" "#PWR0322"
-			(at 209.55 121.92 0)
+			(at 212.09 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11130,7 +11190,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 207.01 121.9199 90)
+			(at 209.55 121.9199 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11141,7 +11201,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 203.2 121.92 0)
+			(at 205.74 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11152,7 +11212,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 203.2 121.92 0)
+			(at 205.74 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11163,7 +11223,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 203.2 121.92 0)
+			(at 205.74 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

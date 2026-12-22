@@ -743,6 +743,30 @@
       {
         "netclass": "PWR_High",
         "pattern": "/Clk, Reset, Glue and Power/SW"
+      },
+      {
+        "netclass": "PWR_Rail",
+        "pattern": "/UART & Sound Interface/C1+"
+      },
+      {
+        "netclass": "PWR_Rail",
+        "pattern": "/UART & Sound Interface/C1-"
+      },
+      {
+        "netclass": "PWR_Rail",
+        "pattern": "/UART & Sound Interface/C2+"
+      },
+      {
+        "netclass": "PWR_Rail",
+        "pattern": "/UART & Sound Interface/C2-"
+      },
+      {
+        "netclass": "PWR_Rail",
+        "pattern": "/UART & Sound Interface/VS+"
+      },
+      {
+        "netclass": "PWR_Rail",
+        "pattern": "/UART & Sound Interface/VS-"
       }
     ]
   },
@@ -911,6 +935,12 @@
           "group_by": false,
           "label": "Beschreibung",
           "name": "Description",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Distributor",
+          "name": "Distributor",
           "show": false
         }
       ],
