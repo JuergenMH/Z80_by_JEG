@@ -37131,6 +37131,78 @@
 			(justify left bottom)
 		)
 	)
+	(gr_text "TX UART 1\nred 3mm"
+		(at 194.945 53.34 0)
+		(layer "User.3")
+		(uuid "524d4ec0-4ba8-413d-b411-9667f42a7db2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "RX UART 1\ngreen 3mm"
+		(at 194.945 58.42 0)
+		(layer "User.3")
+		(uuid "6ed2e905-06db-4b09-a9c2-bd67d3f8756f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "TX UART 2\nred 3mm"
+		(at 194.945 63.5 0)
+		(layer "User.3")
+		(uuid "84ad4cb6-5bb8-4ae7-bb9c-896ea73ffffb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "RX UART 2\ngreen 3mm"
+		(at 194.945 68.58 0)
+		(layer "User.3")
+		(uuid "ee4aa4ad-1202-4b09-997b-26a052b0a93c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "Board Power\nblue 3mm"
+		(at 194.945 73.66 0)
+		(layer "User.3")
+		(uuid "bd2ae2b0-bf47-4f26-971e-11769e085612")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "Host Power\ngreen 3mm"
+		(at 194.945 78.74 0)
+		(layer "User.3")
+		(uuid "70477dce-3c2f-409a-87d4-ac3a8a30a512")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
 	(table
 		(column_count 4)
 		(uuid "ae16bd7b-9287-4b31-8d24-8788d0260cfa")
