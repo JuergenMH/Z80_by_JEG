@@ -8779,6 +8779,28 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 40.64 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "X7R-2,5 100N KOM "
+			(at 40.64 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e33c8e2d-55f2-4e0e-a7fe-444e152ff088")
 		)
@@ -8851,6 +8873,28 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
+			(at 255.27 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 255.27 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "RAD 100/25 "
 			(at 255.27 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -8941,6 +8985,28 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 25.4 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "OSZI 7,372800 "
+			(at 25.4 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "8"
 			(uuid "2d011f32-940c-4c29-befd-46add6fcc552")
 		)
@@ -9018,6 +9084,28 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 41.91 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 41.91 25.4 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "X7R-2,5 100N KOM "
+			(at 41.91 25.4 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9185,6 +9273,28 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 137.16 33.02 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "X7R-2,5 100N KOM "
+			(at 137.16 33.02 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d93231ba-de48-461b-94cf-a410172ecfd7")
 		)
@@ -9255,6 +9365,28 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
+			(at 114.3 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 114.3 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "DIP DTS-63N "
 			(at 114.3 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -9762,6 +9894,28 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 62.23 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "74HC 74 "
+			(at 62.23 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "ac7c7445-5400-4d80-a756-b40f54394900")
 		)
@@ -10071,6 +10225,28 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 215.9 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "X7R-G0805 100N "
+			(at 215.9 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6eb3cfaa-ff98-449d-813e-6867a32ab6b9")
 		)
@@ -10143,6 +10319,28 @@
 			)
 		)
 		(property "Description" "Dual D Flip-flop, Set & Reset"
+			(at 45.72 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 45.72 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "74HC 74 "
 			(at 45.72 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -10349,7 +10547,7 @@
 				)
 			)
 		)
-		(property "Distr. #1 Name" ""
+		(property "Distr. #1 Name" "Mouser"
 			(at 187.96 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -11102,6 +11300,28 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 170.18 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "DC BU21 90 "
+			(at 170.18 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "f4a1a62a-8bd4-4303-aa9f-a8fb95e1e87f")
 		)
@@ -11177,6 +11397,28 @@
 			)
 		)
 		(property "Description" "Binary counter (14-stages) and oscillator"
+			(at 45.72 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 45.72 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "74HC 4060 "
 			(at 45.72 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -11455,6 +11697,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 218.44 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 218.44 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "X7R-2,5 100N KOM "
 			(at 218.44 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -11940,6 +12204,28 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 88.9 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "X7R-2,5 100N KOM "
+			(at 88.9 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "33492427-8f17-4c71-81a2-bed93f3f0ac4")
 		)
@@ -12329,6 +12615,17 @@
 				(justify bottom)
 			)
 		)
+		(property "Distr. #1 Name" "Lager, Mouser"
+			(at 77.47 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "5"
 			(uuid "4fa2c055-0898-4855-91a2-8aa71a7e3e7c")
 		)
@@ -12498,6 +12795,17 @@
 			)
 		)
 		(property "Description" "Heatsink"
+			(at 232.41 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Lager"
 			(at 232.41 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -12709,6 +13017,28 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 25.4 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "74HC 74 "
+			(at 25.4 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "ac7c7445-5400-4d80-a756-b40f54394902")
 		)
@@ -12815,6 +13145,28 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 57.15 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 57.15 80.01 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "X7R-2,5 100N KOM "
+			(at 57.15 80.01 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12973,6 +13325,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 203.2 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 203.2 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "X7R-2,5 100N KOM "
 			(at 203.2 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -13324,6 +13698,28 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 241.3 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "X7R-2,5 100N KOM "
+			(at 241.3 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "dccc6ae0-ce51-4bbd-bf11-3ecf238bb284")
 		)
@@ -13473,6 +13869,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 111.76 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 111.76 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "METALL 10,0K "
 			(at 111.76 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -13666,6 +14084,28 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 228.6 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "X7R-2,5 100N KOM "
+			(at 228.6 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f0a91da6-941d-4180-a949-154fa6dfd8a1")
 		)
@@ -13816,6 +14256,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 102.87 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 102.87 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "METALL 10,0K "
 			(at 102.87 154.94 0)
 			(hide yes)
 			(show_name no)

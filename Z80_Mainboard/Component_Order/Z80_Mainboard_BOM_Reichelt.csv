@@ -1,0 +1,52 @@
+﻿Reference;Value;Footprint;Qty;DNP;Distr. #1 Name;Distr. #1 Order nr;Distr. #1 Price €/pice
+C100,C101,C102,C103,C105,C106,C108,C109,C112,C201,C202,C301,C306,C400;100nF;Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm;14;;Reichelt;X7R-2,5 100N KOM;0,05
+C104;100µF/25V/LowESR;Capacitor_THT:CP_Radial_D6.3mm_P2.50mm;1;;Reichelt;FM-A 100 25;
+C107,C200,C304,C305;100nF;Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder;4;;Reichelt;X7R-G0805 100N;0,04
+C110;330µF/25V/LowESR;Capacitor_THT:CP_Radial_D8.0mm_P3.50mm;1;;Reichelt;FM-A 330U 25B;
+C111,C204,C300,C401;100µF/25V;Capacitor_THT:CP_Radial_D5.0mm_P2.50mm;4;;Reichelt;RAD 100/25;0,04
+C302,C307,C308,C309;2µ2/25V;Capacitor_THT:CP_Radial_D5.0mm_P2.00mm;4;;Reichelt;SU-A 2,2U 50;0,09
+C303;4µ7/25V;Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A_HandSolder;1;;Reichelt;SMD TAN.4,7/25;0,26
+D100;1N5819;Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal;1;Nicht bestücken;Reichelt;1N 5819;
+D101;1N5822;Diode_THT:D_DO-201AD_P12.70mm_Horizontal;1;;Reichelt;1N 5822;
+D300,D301,D302,D303;3mm/gelb/2mA;LED_THT:LED_D3.0mm_Horizontal_O6.35mm_Z6.0mm;4;Im Lager;Im Lager;-;
+D304;3mm/grün/2mA (Host-Power);LED_THT:LED_D3.0mm_Horizontal_O6.35mm_Z6.0mm;1;Im Lager;Im Lager;-;
+D305;3mm/grün/2mA (Power);LED_THT:LED_D3.0mm_Horizontal_O6.35mm_Z6.0mm;1;Im Lager;Im Lager;-;
+HS300;Heatsink;Heatsink:Heatsink_AAVID_TV5G_TO220_Horizontal;1;;Reichelt;576802B00000G;1,99
+J100;Box Header vertical 10pol white;Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical;1;;Reichelt;HEBW 21;
+J101;Barrel_Jack_Switch;Connector_BarrelJack:BarrelJack_GCT_DCJ200-10-A_Horizontal;1;;Reichelt;DC BU21 90;1,20
+J200;Wanne 40pol, abgewinkelt;Connector_IDC:IDC-Header_2x20_P2.54mm_Vertical;1;;Reichelt;WSL 40W;0,33
+J300,J301;C1X7;Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Vertical;2;;Reichelt;SL 1X40G 2,54;0,30
+J302;Jumperblock;Connector_PinHeader_2.54mm:PinHeader_2x02_P2.54mm_Vertical;1;;Reichelt;SL 2X20G 2,54;0,40
+J303,J400,J401,J402;Box Header vertical 10pol black;Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical;4;;Reichelt;WSL 10G;0,14
+J304;Sub-D9 male 90°;Connector_Dsub:DSUB-9_Pins_Horizontal_P2.77x2.84mm_EdgePinOffset7.70mm_Housed_MountingHolesOffset9.12mm;1;;Reichelt;D-SUB ST 09GW;0,99
+J305;USB_C_Receptacle_USB2.0_16P;Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12;1;Im Lager;Im Lager;-;
+L100;330µH;Inductor_THT:L_Radial_D12.5mm_P7.00mm_Fastron_09HCP;1;;Reichelt;L-09HVP 330µ;
+R100,R101;10K;Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal;2;;Reichelt;METALL 10,0K;0,08
+R300;4K7;Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder;1;;Reichelt;SMD-0805 4,70K;0,04
+R301;10K;Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder;1;;Reichelt;SMD-0805 10,0K;0,04
+R302;1K5;Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder;1;;Reichelt;SMD-0805 1,50K;0,04
+R303,R304;5K1;Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder;2;;Reichelt;SMD-0805 5,10K;0,04
+RN300;1K5;Resistor_THT:R_Array_SIP6;1;;Reichelt;SIL 6-5 1,5K;0,12
+RN301;10K;Resistor_THT:R_Array_SIP9;1;;Reichelt;SIL 9-8 10K;0,12
+SW100;SW_Push;Button_Switch_THT:SW_Tactile_SPST_Angled_PTS645Vx58-2LFS;1;;Reichelt;DIP DTS-63N;0,35
+SW300;SW_Push;Button_Switch_THT:SW_PUSH_6mm;1;;Reichelt;TASTER 3301;0,20
+U100;7,3728MHz;Oscillator:Oscillator_DIP-14;1;;Reichelt;OSZI 7,372800;2,40
+U101;74HC74;Package_DIP:DIP-14_W7.62mm;1;;Reichelt;74HC 74;0,64
+U102;74HC4060;Package_DIP:DIP-16_W7.62mm;1;;Reichelt;74HC 4060;0,60
+U103;MAX801MCPA;Package_DIP:DIP-8_W7.62mm_Socket;1;Im Lager;Im Lager;-;
+U104;ATF1504AS-10JU44;Package_LCC:PLCC-44_THT-Socket;1;Im Lager;Im Lager;-;
+U105;LM2575-5;Z80_Mainboard:TO-220-5_Vertical;1;;Reichelt;LM2575T-5G;
+U200;Z84C00xxP;Package_DIP:DIP-40_W15.24mm;1;;Reichelt;Z84C0008PEC;6,50
+U201;AS6C1008-xxP;Package_DIP:DIP-32_W15.24mm;1;;Reichelt;AS 6C1008-55PCN;11,70
+U202;27C256;Package_DIP:DIP-28_W15.24mm;1;;Reichelt;27C256-100;7,88
+U300;XR88C681;Package_DIP:DIP-40_W15.24mm;1;Im Lager;Im Lager;-;
+U301;FT232RL;Package_SO:SSOP-28_5.3x10.2mm_P0.65mm;1;;Reichelt;FT232RNL;4,76
+U302;MAX232;Package_DIP:DIP-16_W7.62mm;1;;Reichelt;MAX232EPE;2,40
+U400;UPD71055;Package_DIP:DIP-40_W15.24mm;1;Im Lager;Im Lager;-;
+SOCK_PLCC44 (U104);PLCC-44 Sockel;Package_LCC:PLCC-44_THT-Socket;1;;Reichelt;PLCC 44;0,50
+SOCK_DIL40 (U200,U300,U400);DIL-40 Präzisionssockel;Package_DIP:DIP-40_W15.24mm;3;;Reichelt;GS 40P;0,65
+SOCK_DIL32 (U201);DIL-32 Präzisionssockel;Package_DIP:DIP-32_W15.24mm;1;;Reichelt;GS 32P;0,55
+SOCK_DIL28 (U202);DIL-28 Präzisionssockel;Package_DIP:DIP-28_W15.24mm;1;;Reichelt;GS 28P;0,45
+SOCK_DIL16 (U102,U302);DIL-16 Präzisionssockel;Package_DIP:DIP-16_W7.62mm;2;;Reichelt;GS 16P;0,25
+SOCK_DIL14 (U100,U101);DIL-14 Präzisionssockel;Package_DIP:DIP-14_W7.62mm;2;;Reichelt;GS 14P;0,22
+SOCK_DIL8 (U103);DIL-8 Präzisionssockel;Package_DIP:DIP-8_W7.62mm_Socket;1;;Reichelt;GS 8P;0,15

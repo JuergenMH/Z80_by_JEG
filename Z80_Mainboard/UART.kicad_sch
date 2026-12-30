@@ -9801,6 +9801,28 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 199.39 114.3 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "SU-A 2,2U 50 "
+			(at 199.39 114.3 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7e58d032-f685-47f3-8554-de7172125fed")
 		)
@@ -10115,6 +10137,28 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 194.31 31.75 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "X7R-G0805 100N "
+			(at 194.31 31.75 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "1e555c9c-04c3-45f1-9b79-b7e8f60c3191")
 		)
@@ -10187,6 +10231,28 @@
 			)
 		)
 		(property "Description" "9-pin D-SUB connector, pins (male), Mounting Hole"
+			(at 247.65 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 247.65 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "D-SUB ST 09GW "
 			(at 247.65 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -10458,6 +10524,28 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 199.39 121.92 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "SU-A 2,2U 50 "
+			(at 199.39 121.92 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a698ad6c-917f-4648-96f4-28f6dca09e5a")
 		)
@@ -10608,6 +10696,28 @@
 			)
 		)
 		(property "Description" "8 resistor network, star topology, bussed resistors, small symbol"
+			(at 109.22 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 109.22 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "SIL 9-8 10K "
 			(at 109.22 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -11058,6 +11168,28 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 104.14 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "SL 1X40G 2,54 "
+			(at 104.14 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "4a123bec-6e5e-478c-ac20-7b4b669f59e2")
 		)
@@ -11345,7 +11477,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "3mm/blau/2mA"
+		(property "Value" "3mm/grün/2mA"
 			(at 68.326 138.176 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11392,6 +11524,82 @@
 		(property "Sim.Pins" "1=K 2=A"
 			(at 71.12 139.7 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Name" ""
+			(at 71.12 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" ""
+			(at 71.12 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Price €/pice" ""
+			(at 71.12 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #2 Name" ""
+			(at 71.12 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #2 Order nr" ""
+			(at 71.12 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #2 Price €/pice" ""
+			(at 71.12 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
+			(at 71.12 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11649,6 +11857,28 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 158.75 22.86 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "SMD TAN.4,7/25 "
+			(at 158.75 22.86 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e6890b16-fb0c-4a06-b22b-28e5421dd625")
 		)
@@ -11720,6 +11950,28 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
+			(at 198.12 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 198.12 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "SU-A 2,2U 50 "
 			(at 198.12 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -12125,6 +12377,28 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 167.64 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "FT232RNL "
+			(at 167.64 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "8"
 			(uuid "a095cd80-890e-49be-a46e-f7d13f11ebd8")
 		)
@@ -12285,6 +12559,28 @@
 			)
 		)
 		(property "Sim.Library" ".\\"
+			(at 104.14 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 104.14 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "SL 1X40G 2,54 "
 			(at 104.14 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -12469,6 +12765,28 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 223.52 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "SMD-0805 5,10K "
+			(at 223.52 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "40e642d9-e737-42dd-bdde-34370a1ec0d7")
 		)
@@ -12541,6 +12859,28 @@
 			)
 		)
 		(property "Description" "Dual RS232 driver/receiver, 5V supply, 120kb/s, 0C-70C"
+			(at 172.72 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 172.72 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "MAX232EPE "
 			(at 172.72 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -12673,6 +13013,17 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Amazon"
+			(at 259.08 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "B8"
 			(uuid "4b65230c-8e54-4fa3-9bd6-f7f8d528869d")
 		)
@@ -12756,7 +13107,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "2K2"
+		(property "Value" "1K5"
 			(at 211.1375 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12792,6 +13143,82 @@
 		(property "Description" "Resistor"
 			(at 208.28 52.07 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 208.28 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "SMD-0805 1,50K "
+			(at 208.28 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Price €/pice" ""
+			(at 208.28 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #2 Name" ""
+			(at 208.28 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #2 Order nr" ""
+			(at 208.28 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #2 Price €/pice" ""
+			(at 208.28 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
+			(at 208.28 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12838,7 +13265,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "2K2"
+		(property "Value" "1K5"
 			(at 55.88 163.5759 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12872,6 +13299,28 @@
 			)
 		)
 		(property "Description" "5 resistor network, star topology, bussed resistors, small symbol"
+			(at 48.26 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 48.26 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "SIL 6-5 1,5K "
 			(at 48.26 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -13042,6 +13491,28 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 176.53 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 176.53 22.86 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "X7R-G0805 100N "
+			(at 176.53 22.86 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13287,6 +13758,28 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 209.55 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "SL 2X20G 2,54 "
+			(at 209.55 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "b26af59f-2841-4af5-94e4-c868080d61c9")
 		)
@@ -13375,7 +13868,7 @@
 				)
 			)
 		)
-		(property "Distr. #1 Name" ""
+		(property "Distr. #1 Name" "Reichelt"
 			(at 198.12 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -13386,7 +13879,7 @@
 				)
 			)
 		)
-		(property "Distr. #1 Order nr" ""
+		(property "Distr. #1 Order nr" "SMD-0805 10,0K "
 			(at 198.12 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -13601,6 +14094,17 @@
 			)
 		)
 		(property "Description" "Dual Universal Asynchronous Receiver/Transmitter (DUART), DIP-40"
+			(at 62.23 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Lager, Ebay"
 			(at 62.23 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -13881,6 +14385,28 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 177.8 92.71 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "X7R-2,5 100N KOM "
+			(at 177.8 92.71 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "3c4094c1-ad3e-4144-83c9-5569824d51db")
 		)
@@ -14039,6 +14565,28 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 245.11 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "WSL 10G "
+			(at 245.11 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "8"
 			(uuid "d9213207-5792-4a50-a38a-69cdb7505497")
 		)
@@ -14135,6 +14683,28 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
+			(at 143.51 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 143.51 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "SU-A 2,2U 50 "
 			(at 143.51 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -14397,7 +14967,7 @@
 				)
 			)
 		)
-		(property "Distr. #1 Name" ""
+		(property "Distr. #1 Name" "Reichelt"
 			(at 198.12 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -14408,7 +14978,7 @@
 				)
 			)
 		)
-		(property "Distr. #1 Order nr" ""
+		(property "Distr. #1 Order nr" "SMD-0805 4,70K "
 			(at 198.12 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -14624,6 +15194,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 233.68 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 233.68 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "SMD-0805 5,10K "
 			(at 233.68 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -14862,6 +15454,28 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 68.58 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 68.58 26.67 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "X7R-2,5 100N KOM "
+			(at 68.58 26.67 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15121,6 +15735,28 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 106.68 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "DIP DTS-63N "
+			(at 106.68 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "17c4576f-f900-4db7-9a04-fb18a40cd665")
 		)
@@ -15270,6 +15906,28 @@
 		)
 		(property "Description" "Polarized capacitor"
 			(at 55.88 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 55.88 26.67 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "RAD 100/25 "
+			(at 55.88 26.67 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

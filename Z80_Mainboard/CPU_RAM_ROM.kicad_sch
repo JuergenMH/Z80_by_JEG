@@ -9886,6 +9886,28 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 190.5 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "X7R-2,5 100N KOM "
+			(at 190.5 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3778b936-f747-49e2-9eec-47659209d8a3")
 		)
@@ -10434,6 +10456,28 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 73.66 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "WSL 40W "
+			(at 73.66 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "32"
 			(uuid "63ac452b-44de-4f82-9ca2-a717ea2a7449")
 		)
@@ -10708,7 +10752,7 @@
 				)
 			)
 		)
-		(property "Distr. #1 Name" ""
+		(property "Distr. #1 Name" "Lager, Ebay"
 			(at 130.81 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -10970,6 +11014,28 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 203.2 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "X7R-2,5 100N KOM "
+			(at 203.2 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b6ed1e8b-1055-44c5-bdb9-b7c043b65e95")
 		)
@@ -11042,6 +11108,28 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
+			(at 219.71 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 219.71 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "RAD 100/25 "
 			(at 219.71 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -11291,6 +11379,28 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 177.8 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "X7R-G0805 100N "
+			(at 177.8 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0c478c68-ae5a-4fcb-85ff-6010ce53c62f")
 		)
@@ -11441,6 +11551,17 @@
 			)
 		)
 		(property "Description" "OTP EPROM 256 KiBit"
+			(at 256.54 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Lager, Ebay"
 			(at 256.54 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -11679,6 +11800,28 @@
 			)
 		)
 		(property "Description" "1-Mbit (128K X 8-bit) Low Power CMOS SRAM, single 2.7V ~ 5.5V power supply, 55ns, DIP-32"
+			(at 193.04 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 193.04 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "AS 6C1008-55PCN"
 			(at 193.04 66.04 0)
 			(hide yes)
 			(show_name no)
