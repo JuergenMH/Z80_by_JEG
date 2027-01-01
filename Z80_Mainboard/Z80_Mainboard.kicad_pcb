@@ -225,6 +225,32 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d7733b43-47bc-43a9-bd99-58abfe622d2f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "METALL 10,0K "
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7cdd3e79-f65c-4f5a-a77e-373b3077c726")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/fa1ab487-706b-49d4-94b7-87df03cd958f/d63e3ef6-ad58-4db3-b9e4-6c1d55b8c02f")
 		(sheetname "/Clk, Reset, Glue and Power/")
@@ -409,6 +435,32 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "b3e4ff3b-bb15-414a-abb6-b4ddec83048a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "46b8202c-d28f-4d9f-ad05-12f5532fc5b7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "X7R-2,5 100N KOM "
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5a041bd5-c265-4213-bbbf-4074d7601e14")
 			(effects
 				(font
 					(size 1 1)
@@ -899,6 +951,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5fc4b399-aea1-4dc2-a4c6-87761e1c50eb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6b4af4e1-0746-4586-b7d5-daa411b5e2d6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "D-SUB ST 09GW "
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4c26e4c4-c41d-4027-92ef-40e24d4a6ba0")
 			(effects
 				(font
 					(size 1 1)
@@ -1624,6 +1702,32 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2d910cfc-d7c1-46a5-adb8-1c92ec32e587")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "X7R-2,5 100N KOM "
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2ecf0312-1075-4ce7-96dd-35151888c6a2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/fa1ab487-706b-49d4-94b7-87df03cd958f/b6f8b22d-8fb0-4b5d-8a4f-40797a78101a")
 		(sheetname "/Clk, Reset, Glue and Power/")
@@ -1831,6 +1935,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2e6efd76-7102-46fa-8e06-fa5af985227d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aecdb6e9-5668-4b15-94ee-07563f76f5b2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "WSL 10G "
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "725a3094-a51f-495e-a58c-cd46d857e9f5")
 			(effects
 				(font
 					(size 1 1)
@@ -2449,6 +2579,32 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9e9f9237-a1ec-4cfe-9822-326f39e3d00c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "X7R-2,5 100N KOM "
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aea10c4e-0c38-4b66-9664-5b1cabed6267")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/fa1ab487-706b-49d4-94b7-87df03cd958f/a07e5a7f-b88c-4f95-b71e-698e93d379e7")
 		(sheetname "/Clk, Reset, Glue and Power/")
@@ -2604,7 +2760,7 @@
 				)
 			)
 		)
-		(property "Value" "Wanne 40pol, abgewinkelt"
+		(property "Value" "Wanne 40pol, gerade"
 			(at 1.27 54.36 0)
 			(layer "F.Fab")
 			(uuid "74b06527-54b4-4fb1-952b-b9d6b33e95cc")
@@ -2642,6 +2798,97 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "9b20876e-3777-4f94-a67e-354fa65ec374")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dedbde9b-4d57-4f8d-8cb5-1d12fe6ddb54")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "WSL 40W "
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "041dc5b3-cb4e-492f-9a7f-c7d93e503c74")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Price €/pice" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "007ae675-8b00-42c1-8252-2d2ddc778ddc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #2 Name" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f77ba0fb-a1c1-417c-b589-cf47785d3157")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #2 Order nr" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "377a605a-caf0-43b3-a32b-ae1ca621441c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #2 Price €/pice" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7d2cda39-ed32-4e0e-b02c-cef0f2270102")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distributor" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5d93e54f-b04c-4ca5-9650-a9ca9262006f")
 			(effects
 				(font
 					(size 1 1)
@@ -3451,6 +3698,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Amazon"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "addad8d5-f277-437d-a436-7c3eee80407f")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -4600,6 +4860,32 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7d154ebd-f1cb-43dd-b82f-b1acbe61ae92")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "DC BU21 90 "
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "580ffb86-2f2d-4a19-8826-6f880ed17ee0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "BarrelJack*")
 		(path "/fa1ab487-706b-49d4-94b7-87df03cd958f/660ebd39-ddfc-41c4-b751-4cd55f9fd1c6")
 		(sheetname "/Clk, Reset, Glue and Power/")
@@ -4944,6 +5230,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "586ad7d5-682d-44b8-9d68-26553bbbe53c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Lager, Ebay"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "62fff3a9-a9b0-4f3c-b4d4-24798464a51a")
 			(effects
 				(font
 					(size 1 1)
@@ -5621,6 +5920,32 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "66d729b0-dd37-40d9-ac0e-8d58ba675a53")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "X7R-2,5 100N KOM "
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9433b70e-f6a3-4ec0-a867-a02e64015d9f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/fa1ab487-706b-49d4-94b7-87df03cd958f/07d2fb55-e359-450c-90cc-82cecf78e6fa")
 		(sheetname "/Clk, Reset, Glue and Power/")
@@ -5815,6 +6140,32 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "b003db0c-d429-4e0b-bf25-754b188472ae")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f71469f9-3df5-4e52-9caf-0ae20cb4219e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "FT232RNL "
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3ccb1a00-fb06-4fec-b308-6af6ea243523")
 			(effects
 				(font
 					(size 1 1)
@@ -6432,6 +6783,32 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5027ff1d-832c-4b81-a9d3-f759574e10d3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "SL 1X40G 2,54 "
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6a9789bb-83cc-48dc-ab23-7719427c8d2a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0/5f8cfdfe-ad9e-492a-897b-5abf182a3be3")
 		(sheetname "/UART & Sound Interface/")
@@ -7036,6 +7413,32 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "d893d189-0ccd-45b8-b6f8-a2aab3929584")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d9dfbea9-f478-469d-8dcb-43bdbb657da2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "SU-A 2,2U 50 "
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1055429d-c26c-48ec-803a-d05e6b6ac11e")
 			(effects
 				(font
 					(size 1 1)
@@ -8405,6 +8808,32 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cc1f469d-be60-4efc-854e-cba78d035f30")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "SU-A 2,2U 50 "
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8617e1c0-8e62-4ea8-86a7-aaab31bc35e6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "CP_*")
 		(path "/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0/34a99f19-e24b-48c6-81a6-129ce2e3d92d")
 		(sheetname "/UART & Sound Interface/")
@@ -9759,6 +10188,32 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "41c03118-5f49-448d-b7d2-b057a6efed45")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "OSZI 7,372800 "
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c70f11b4-6edc-4cb4-b809-abfb172382f4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Oscillator*DIP*14*")
 		(path "/fa1ab487-706b-49d4-94b7-87df03cd958f/0a5c38da-1b30-422c-9246-142acd885a57")
 		(sheetname "/Clk, Reset, Glue and Power/")
@@ -10161,6 +10616,32 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cfe5a289-0e45-4ff7-9dc2-80a13f66329c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "X7R-G0805 100N "
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b468ec46-b9be-4f3d-816a-5d099749c6eb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0/20b2f733-877c-42e9-800f-45ae9501cde6")
 		(sheetname "/UART & Sound Interface/")
@@ -10312,6 +10793,32 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "ab98d854-674f-4163-b2a2-b17c53049177")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0cce0f1d-d8f9-4b99-a7ba-9f12cf7ce1be")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "SIL 9-8 10K "
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f63639d5-6ece-4a29-a76f-f68a1bf2d1aa")
 			(effects
 				(font
 					(size 1 1)
@@ -10640,6 +11147,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9a0ea35d-10b9-4256-8324-3199e4638c57")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Lager, Mouser"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "917c4fbe-9a81-4e0e-9a1b-83d80e89f6dd")
 			(effects
 				(font
 					(size 1 1)
@@ -10997,7 +11517,7 @@
 				)
 			)
 		)
-		(property "Distr. #1 Name" ""
+		(property "Distr. #1 Name" "Reichelt"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11010,7 +11530,7 @@
 				)
 			)
 		)
-		(property "Distr. #1 Order nr" ""
+		(property "Distr. #1 Order nr" "SMD-0805 10,0K "
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11353,7 +11873,7 @@
 				)
 			)
 		)
-		(property "Distr. #1 Name" ""
+		(property "Distr. #1 Name" "Reichelt"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11366,7 +11886,7 @@
 				)
 			)
 		)
-		(property "Distr. #1 Order nr" ""
+		(property "Distr. #1 Order nr" "SMD-0805 4,70K "
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11602,6 +12122,32 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d3f4b30a-49b4-45d0-bec0-4e1002b2d194")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "X7R-2,5 100N KOM "
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5946fa88-8e20-41dc-8352-8c58ff124bf9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/fa1ab487-706b-49d4-94b7-87df03cd958f/d08d0eab-517b-42f6-adce-c3ef70c5d93b")
 		(sheetname "/Clk, Reset, Glue and Power/")
@@ -11808,6 +12354,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5722f39f-d5de-4c8b-951d-fb7d5746aab2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "57488b10-9d74-4970-a895-6fa81ede497e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "WSL 10G "
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bca82fd6-5809-4fae-94d5-bfe8db8a15c6")
 			(effects
 				(font
 					(size 1 1)
@@ -12821,6 +13393,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e32ba683-43b4-4022-9ab5-80c2fdcdb61c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "52ac8bd5-d9f9-4311-b5ce-4b19af79b073")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "RAD 100/25 "
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "70f12d96-887e-4999-84c6-171192496810")
 			(effects
 				(font
 					(size 1 1)
@@ -16034,6 +16632,32 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b02f2e40-01e1-4b29-ab71-8d8e6d5dd6c2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "METALL 10,0K "
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f670d4b4-4cb1-4864-8da2-5571fb214674")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/fa1ab487-706b-49d4-94b7-87df03cd958f/e68ed07e-d464-45ad-ba4e-026f19a47f0a")
 		(sheetname "/Clk, Reset, Glue and Power/")
@@ -16218,6 +16842,32 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "b065bff5-1ac9-4877-91c2-221a0ae2da83")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c1bceba0-c50a-490d-9a8f-19c4bfc90048")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "X7R-2,5 100N KOM "
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fccf7be6-8744-4b94-bd33-75f18b0990bd")
 			(effects
 				(font
 					(size 1 1)
@@ -16611,6 +17261,32 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "c52d94b6-3174-41e7-ac98-6e529bc4bad3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7358b4fc-fdc1-43d5-b525-075014eaf180")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "RAD 100/25 "
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ceec1181-d0eb-4043-b704-259fa72c3fae")
 			(effects
 				(font
 					(size 1 1)
@@ -18003,6 +18679,19 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Lager, Ebay"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4943ca85-78ce-4e29-8b35-a7a786a7bd4a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0/c49dbd54-997a-4387-b5a4-7a806151988c")
 		(sheetname "/UART & Sound Interface/")
 		(sheetfile "UART.kicad_sch")
@@ -18672,6 +19361,19 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Lager, Ebay"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1f454c7b-4b03-4d70-93e2-05ed52e72c09")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "DIP*W15.24mm*")
 		(path "/7c651d40-93f1-4091-a48d-cc5418babb3f/b7866671-edcc-42e0-9d9a-c016bfcf1dbe")
 		(sheetname "/CPU, RAM, ROM/")
@@ -19223,6 +19925,32 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2f5cee0f-87cb-44ed-8e3a-c4c041321c4f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "WSL 10G "
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0ca752cf-640f-4340-8b09-a8e04fe9b682")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_2x??_*")
 		(path "/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0/d71cb680-93ae-425c-a2a1-719c671b8673")
 		(sheetname "/UART & Sound Interface/")
@@ -19696,6 +20424,32 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "d5c5327b-d1d7-4ad6-9bab-9140e05e768a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8ce56de4-38b9-4192-8e5a-85edf5b1ef46")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "X7R-2,5 100N KOM "
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "278b4079-7912-44e9-95ee-44a898861f97")
 			(effects
 				(font
 					(size 1 1)
@@ -21474,6 +22228,32 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d7ccb614-75ca-49d5-9549-4e73aaf0d0da")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "SU-A 2,2U 50 "
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ead4ab52-d0ea-411c-8160-73703e0c5919")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "CP_*")
 		(path "/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0/dd80e8ef-32b1-437b-ab84-74e8a1a54e39")
 		(sheetname "/UART & Sound Interface/")
@@ -22842,6 +23622,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5f73605b-3635-4ee6-9987-a35d57453591")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "db0b21a5-3378-4673-b0a5-39c59ff07603")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "RAD 100/25 "
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "367cfac8-5d4c-4057-8092-3fe5823fdd88")
 			(effects
 				(font
 					(size 1 1)
@@ -24221,6 +25027,32 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e49e18ab-a1a8-4747-9bb4-ee0461630037")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "X7R-2,5 100N KOM "
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e859b0ef-067b-4311-999e-b0490482fbc9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/fa1ab487-706b-49d4-94b7-87df03cd958f/e42415f9-80e2-41a4-8f2e-d73dab58f0a8")
 		(sheetname "/Clk, Reset, Glue and Power/")
@@ -24414,6 +25246,32 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "adc3452d-9a6b-445f-bde3-ec76dbac47c0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f5a09254-1bc6-4d6a-98f7-2c8ad11b228c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "MAX232EPE "
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "37918a92-9cd2-4202-8a70-10ef2b59e6c1")
 			(effects
 				(font
 					(size 1 1)
@@ -24839,6 +25697,32 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dd876a37-757c-4ccc-80a4-2d02920a0f1f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "SL 1X40G 2,54 "
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7ece8c65-14d4-42b9-9525-4d8009d1e561")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0/927c1bed-afa6-4ae2-b0ba-deb90d982f45")
 		(sheetname "/UART & Sound Interface/")
@@ -25128,6 +26012,32 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "17b65653-06fd-483c-a62a-b486b9e3690a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ef12887a-596f-4602-b1ff-c3b7d1a7a33b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "X7R-2,5 100N KOM "
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f848517a-fd68-48fb-b621-c16e06bede2d")
 			(effects
 				(font
 					(size 1 1)
@@ -25633,6 +26543,32 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "b6368030-fbe2-4c66-a466-b87613584fa6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6140ba21-dffd-4791-991a-660b5e357244")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "SL 2X20G 2,54 "
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "58e6543d-606e-41f9-abd0-a1d9a0429670")
 			(effects
 				(font
 					(size 1 1)
@@ -26362,6 +27298,32 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d0240e1a-108e-4eaa-baf7-6751575d7a1d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "X7R-2,5 100N KOM "
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "db4a7607-fb4e-42ff-b8b8-192c2f930342")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/7c651d40-93f1-4091-a48d-cc5418babb3f/7ad9b4b4-f8e7-484a-8e0f-21e4e2749119")
 		(sheetname "/CPU, RAM, ROM/")
@@ -26555,6 +27517,32 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "597757b2-43a4-4e74-8b6d-b997b2f2a22b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "81a6ceaa-6bdf-4c1b-8562-7444736947d0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "X7R-2,5 100N KOM "
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dfa7b3bb-ec15-4955-9485-101ba420b549")
 			(effects
 				(font
 					(size 1 1)
@@ -26882,6 +27870,32 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6359a0a8-a7fa-4795-bc81-18c19c400cd4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "SMD-0805 5,10K "
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dfb9a5a3-81b9-4172-8f3d-d89e92c8af8a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0/9315ce62-1424-4160-8c9b-35070b449fcc")
 		(sheetname "/UART & Sound Interface/")
@@ -27047,6 +28061,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d0092d32-6bfd-43c3-9c1c-086221697a5e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2a669522-818f-4f38-9105-993e667572f4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "WSL 10G "
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8d21f632-3c7e-48f8-96cd-dd4cfde39031")
 			(effects
 				(font
 					(size 1 1)
@@ -27534,6 +28574,32 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6a479586-f0b9-404e-b911-06a291e59f7e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "74HC 4060 "
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f8c70f05-d0b3-4a9d-bd06-fb68304b21f2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "DIP?16*7.62* TSSOP*16*4.4x5* SOIC*16*3.9x9.9*")
 		(path "/fa1ab487-706b-49d4-94b7-87df03cd958f/6b13c587-1755-4472-a8f5-d63db630877d")
 		(sheetname "/Clk, Reset, Glue and Power/")
@@ -27940,6 +29006,32 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1e6bc038-58ac-4263-8700-a4a972c7a899")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "X7R-G0805 100N "
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "252c40e2-6c0e-4935-a779-c9f909eb2412")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0/a6c153b8-d239-4361-b890-88d355e3bdf4")
 		(sheetname "/UART & Sound Interface/")
@@ -28091,6 +29183,32 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "c3dd241d-babc-4274-bbd5-bb12b50648fa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "83c5c434-f243-499d-8c62-b4d5d1f86408")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "X7R-2,5 100N KOM "
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "257263bc-a8ec-4e66-93b3-9ed4f8f51a18")
 			(effects
 				(font
 					(size 1 1)
@@ -28253,7 +29371,7 @@
 				)
 			)
 		)
-		(property "Value" "2K2"
+		(property "Value" "1K5"
 			(at 7.62 2.31 90)
 			(layer "F.Fab")
 			(uuid "91b2da25-5444-4886-a6ff-36fb51967012")
@@ -28291,6 +29409,32 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "94e5f20e-c7c8-48f0-adad-770b40940fd0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0617bef4-7b82-4be3-9262-f25eb731bf52")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "SIL 6-5 1,5K "
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f410e4c5-60c1-49c3-b5ab-05dd14747312")
 			(effects
 				(font
 					(size 1 1)
@@ -28508,6 +29652,32 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "7a3e89a5-bfb7-4b1d-a55d-b46c95154925")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "47adb281-00d3-4252-8031-0d9f25099c61")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "74HC 74 "
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e4635314-181f-4a35-bdc4-03011e0776d6")
 			(effects
 				(font
 					(size 1 1)
@@ -28897,6 +30067,32 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "d7ae41cd-dd79-4139-83f4-36732368d23d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "38080390-2c88-49bf-a0b5-2942604d07a6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "SU-A 2,2U 50 "
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "88833c6e-9a46-4f51-a0e0-44933ef63b9a")
 			(effects
 				(font
 					(size 1 1)
@@ -30222,7 +31418,7 @@
 				)
 			)
 		)
-		(property "Value" "2K2"
+		(property "Value" "1K5"
 			(at 0 1.65 0)
 			(layer "F.Fab")
 			(uuid "6688221c-0245-406c-9a39-81583b3816d6")
@@ -30260,6 +31456,97 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "67d34a23-e9f4-411f-a075-fb6d982eeef8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b5e89ec1-957a-4492-94bc-ac78a232bddf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "SMD-0805 1,50K "
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9a8acb2d-8c0f-4b04-9fcd-99148e8cb856")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Price €/pice" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "adfada4e-7f03-479c-bb3a-32a449d464bf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #2 Name" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b3f084f4-c7ca-45aa-9885-2084a71265f1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #2 Order nr" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5cf5f170-1fbb-404d-b43f-c6560519b9d0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #2 Price €/pice" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7c46af1a-20bc-4033-b3b7-8d469817114e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distributor" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f18f0d84-bc40-420f-82c2-18d9ca34af4a")
 			(effects
 				(font
 					(size 1 1)
@@ -30418,6 +31705,32 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "5a1bceac-5b57-4f6a-b8d5-ebce458dcb84")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6f0eb6ec-a4b0-4385-b591-a7501cc84852")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "AS 6C1008-55PCN"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2a14da60-3e08-4c49-94a8-fa3cfc2fe148")
 			(effects
 				(font
 					(size 1 1)
@@ -30962,7 +32275,7 @@
 				)
 			)
 		)
-		(property "Value" "3mm/blau/2mA"
+		(property "Value" "3mm/grün/2mA"
 			(at 1.27 12.71 90)
 			(layer "F.Fab")
 			(uuid "55d89586-566a-40fd-8146-f0b82043454b")
@@ -31013,6 +32326,97 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f8d8370c-a161-40fe-aeca-2fa5fcc260ef")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Name" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a020d920-770d-4a24-86e8-46676dfde989")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ae6ae727-5950-4e63-8d50-8f20e1760bc0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Price €/pice" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4794f88b-146f-43d5-948f-e49c80abc7c5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #2 Name" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7e762109-5f59-4672-ad14-3ddbc8b2e668")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #2 Order nr" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "153a27c9-7fe0-4d28-840c-9676513465b0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #2 Price €/pice" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "43304ac6-ec24-48ef-beb4-b5d28e803307")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distributor" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "76236b47-84be-43f1-907a-253a686b3508")
 			(effects
 				(font
 					(size 1 1)
@@ -31304,7 +32708,7 @@
 				)
 			)
 		)
-		(property "Distr. #1 Name" ""
+		(property "Distr. #1 Name" "Mouser"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -32191,6 +33595,32 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ab305cb0-2d8b-40a4-bfb9-ba87d65db994")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "X7R-2,5 100N KOM "
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c05c38c2-3a74-4bfc-b0a1-9662c9502a3e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0/e840d74e-b3ef-49ab-b297-9bc63af9e019")
 		(sheetname "/UART & Sound Interface/")
@@ -32389,6 +33819,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "71f3f3ba-8dba-4593-835f-5e30a90109dc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e9607a96-cd75-46d3-97d1-22969e0135e6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "DIP DTS-63N "
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b280a3f0-e87d-4c48-8e1d-d758d0a0135c")
 			(effects
 				(font
 					(size 1 1)
@@ -32825,6 +34281,32 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5ad81667-d943-4fae-8ca6-ff8c37ee2898")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "SMD TAN.4,7/25 "
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6e258b0f-d9c9-440a-9e92-56f163fb9222")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "CP_*")
 		(path "/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0/6db9521c-d0d4-43d2-970c-1832d3ce2d02")
 		(sheetname "/UART & Sound Interface/")
@@ -33025,6 +34507,32 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "78bffe94-b867-45fd-8da0-77dd9c9e4add")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "55db6d8c-a9a6-469b-88ea-e7aed859a0dc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "X7R-2,5 100N KOM "
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e632a99b-4017-4dc6-be76-0f43279aafa0")
 			(effects
 				(font
 					(size 1 1)
@@ -33233,6 +34741,32 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5726cc3c-70e7-49aa-97e7-560de300678c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "SMD-0805 5,10K "
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "36e40a27-eae5-439c-b4fc-da74aaa376a8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0/e3d9e754-2ddc-4b5c-bd9b-9081bf5cb9b3")
 		(sheetname "/UART & Sound Interface/")
@@ -33384,6 +34918,32 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "62877f11-66b4-49b8-afb4-c8b8ab2618b6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c7d0cda6-ba94-479b-bdf8-f5d9b099ba92")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "RAD 100/25 "
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3bf1b50c-00b2-4c24-b68a-bdd6dfbb98e2")
 			(effects
 				(font
 					(size 1 1)
@@ -35068,7 +36628,7 @@
 				)
 			)
 		)
-		(property "Distr. #1 Name" ""
+		(property "Distr. #1 Name" "Lager, Ebay"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -35821,6 +37381,32 @@
 				)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5f622f4c-6658-4df9-bc06-02e32a2dd39c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Distr. #1 Order nr" "DIP DTS-63N "
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ae0c2954-54e8-445e-bcb2-7309f9ab70fc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8a74ef10-bbf7-4f57-aba9-0f45f62f38e0/efc4ff79-62f1-434b-8cd1-17dc7ff01dbb")
 		(sheetname "/UART & Sound Interface/")
 		(sheetfile "UART.kicad_sch")
@@ -36504,6 +38090,34 @@
 				(justify mirror)
 			)
 		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "11cfcf0d-d505-4f89-954f-0abc68b2f385")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Distr. #1 Order nr" "X7R-G0805 100N "
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "9ec5d031-7125-4efc-bfd7-9235e002d398")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/fa1ab487-706b-49d4-94b7-87df03cd958f/3bc3c504-9ecb-4bda-bf0a-4857c9c38c38")
 		(sheetname "/Clk, Reset, Glue and Power/")
@@ -36660,6 +38274,34 @@
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "f610e5dc-9cbb-4743-8a70-94222617f8bf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Distr. #1 Name" "Reichelt"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c61a936e-b3f1-4e4c-824b-16433b541b8d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Distr. #1 Order nr" "X7R-G0805 100N "
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "9956b90e-ddba-4eca-a0fc-d7829c6a1b56")
 			(effects
 				(font
 					(size 1 1)
